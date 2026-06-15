@@ -1,0 +1,42 @@
+Found 24 pairs in /data2/anhvv/ai_nlp_rs/datasets/anhvv/data_CT-MRI/test/CT
+
+=== Box (r=8) (2-comp) ===
+  PSNR_CT=16.2093, PSNR_MRI=13.5685, SSIM=0.7070, MI=2.5635, Qabf=0.5070, AG=0.0584, EN=4.4359, SD=0.2757, runtime_s=0.0003
+
+=== Gaussian (sigma=2) (2-comp) ===
+  PSNR_CT=15.8155, PSNR_MRI=15.3255, SSIM=0.7256, MI=2.5196, Qabf=0.5553, AG=0.0564, EN=4.4341, SD=0.2461, runtime_s=0.0003
+
+=== BLF (2-comp) ===
+  PSNR_CT=15.8915, PSNR_MRI=16.0203, SSIM=0.7290, MI=2.9287, Qabf=0.4002, AG=0.0388, EN=4.4731, SD=0.2333, runtime_s=0.0043
+
+=== GF (r=8) (2-comp) ===
+  PSNR_CT=15.4855, PSNR_MRI=15.9472, SSIM=0.7203, MI=2.7243, Qabf=0.4900, AG=0.0477, EN=4.5093, SD=0.2437, runtime_s=0.0008
+
+=== WGF (2-comp) ===
+  PSNR_CT=15.5116, PSNR_MRI=15.9521, SSIM=0.7203, MI=2.7258, Qabf=0.4866, AG=0.0474, EN=4.5117, SD=0.2430, runtime_s=0.0011
+
+=== WLS (2-comp) ===
+  PSNR_CT=19.1372, PSNR_MRI=11.7059, SSIM=0.7256, MI=2.9097, Qabf=0.5134, AG=0.0497, EN=4.4770, SD=0.3114, runtime_s=0.4498
+
+=== RGF (2-comp) ===
+  PSNR_CT=15.5531, PSNR_MRI=14.9973, SSIM=0.7152, MI=2.5417, Qabf=0.5471, AG=0.0605, EN=4.4572, SD=0.2551, runtime_s=0.0163
+
+=== BTF (2-comp) ===
+  PSNR_CT=15.6853, PSNR_MRI=14.6274, SSIM=0.7133, MI=2.5192, Qabf=0.5420, AG=0.0605, EN=4.4466, SD=0.2599, runtime_s=0.0034
+
+=== MLGF (3-comp) (3-comp) ===
+  PSNR_CT=16.0207, PSNR_MRI=15.4262, SSIM=0.7289, MI=2.8269, Qabf=0.4659, AG=0.0441, EN=4.5568, SD=0.2509, runtime_s=0.0016
+
+=== DWT (4 sub-band) (4-comp) ===
+  PSNR_CT=15.9663, PSNR_MRI=15.7612, SSIM=0.7287, MI=2.6493, Qabf=0.3967, AG=0.0477, EN=4.5461, SD=0.2355, runtime_s=0.0015
+
+=== DWT-2level (7 sub) (7-comp) ===
+  PSNR_CT=15.8484, PSNR_MRI=15.3905, SSIM=0.7066, MI=2.4350, Qabf=0.4751, AG=0.0578, EN=4.6722, SD=0.2430, runtime_s=0.0012
+
+=== LP (4-level) (5-comp) ===
+  PSNR_CT=17.2283, PSNR_MRI=12.8357, SSIM=0.7258, MI=2.6492, Qabf=0.5569, AG=0.0566, EN=4.5015, SD=0.2956, runtime_s=0.0004
+
+Saved → /data2/anhvv/ai_nlp_rs/research/decomp_experiment/decomp_benchmark_results.csv
+Saved → /data2/anhvv/ai_nlp_rs/research/decomp_experiment/decomp_benchmark_results.md
+
+DONE.

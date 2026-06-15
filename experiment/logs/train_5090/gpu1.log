@@ -1,0 +1,613 @@
+===== GPU1: TRAIN c3_sobel_mamba (C3) =====
+Training on 738 pairs | batch=4 | device=cuda
+Variant: c3_sobel_mamba | modules: {'use_attn': False, 'use_mamba': True, 'use_feb': False}
+  Epoch 1/60  Step 20/184  loss=0.9517  grad=0.069  ssim=0.215  freq=0.011
+  Epoch 1/60  Step 40/184  loss=0.8046  grad=0.058  ssim=0.181  freq=0.010
+  Epoch 1/60  Step 60/184  loss=0.8324  grad=0.054  ssim=0.241  freq=0.010
+  Epoch 1/60  Step 80/184  loss=0.7511  grad=0.047  ssim=0.242  freq=0.008
+  Epoch 1/60  Step 100/184  loss=0.6950  grad=0.043  ssim=0.217  freq=0.008
+  Epoch 1/60  Step 120/184  loss=0.7343  grad=0.047  ssim=0.218  freq=0.009
+  Epoch 1/60  Step 140/184  loss=0.7298  grad=0.045  ssim=0.230  freq=0.008
+  Epoch 1/60  Step 160/184  loss=0.7241  grad=0.046  ssim=0.219  freq=0.008
+  Epoch 1/60  Step 180/184  loss=0.5935  grad=0.036  ssim=0.198  freq=0.007
+Epoch 0001  avg_loss=0.8013  time=113.1s  lr=9.99e-05
+  Epoch 2/60  Step 20/184  loss=0.7229  grad=0.045  ssim=0.226  freq=0.008
+  Epoch 2/60  Step 40/184  loss=0.6646  grad=0.042  ssim=0.206  freq=0.008
+  Epoch 2/60  Step 60/184  loss=0.6809  grad=0.043  ssim=0.211  freq=0.008
+  Epoch 2/60  Step 80/184  loss=0.6579  grad=0.042  ssim=0.191  freq=0.008
+  Epoch 2/60  Step 100/184  loss=0.5565  grad=0.033  ssim=0.190  freq=0.006
+  Epoch 2/60  Step 120/184  loss=0.8657  grad=0.055  ssim=0.268  freq=0.010
+  Epoch 2/60  Step 140/184  loss=0.5914  grad=0.033  ssim=0.220  freq=0.006
+  Epoch 2/60  Step 160/184  loss=0.6472  grad=0.034  ssim=0.261  freq=0.007
+  Epoch 2/60  Step 180/184  loss=0.5909  grad=0.036  ssim=0.197  freq=0.006
+Epoch 0002  avg_loss=0.6517  time=112.7s  lr=9.97e-05
+  Epoch 3/60  Step 20/184  loss=0.7190  grad=0.042  ssim=0.251  freq=0.008
+  Epoch 3/60  Step 40/184  loss=0.5970  grad=0.034  ssim=0.220  freq=0.007
+  Epoch 3/60  Step 60/184  loss=0.5390  grad=0.029  ssim=0.215  freq=0.006
+  Epoch 3/60  Step 80/184  loss=0.4497  grad=0.025  ssim=0.168  freq=0.005
+  Epoch 3/60  Step 100/184  loss=0.6453  grad=0.037  ssim=0.230  freq=0.007
+  Epoch 3/60  Step 120/184  loss=0.7090  grad=0.043  ssim=0.231  freq=0.008
+  Epoch 3/60  Step 140/184  loss=0.6238  grad=0.036  ssim=0.222  freq=0.007
+  Epoch 3/60  Step 160/184  loss=0.6023  grad=0.036  ssim=0.207  freq=0.007
+  Epoch 3/60  Step 180/184  loss=0.5788  grad=0.033  ssim=0.213  freq=0.006
+Epoch 0003  avg_loss=0.6274  time=112.7s  lr=9.94e-05
+  Epoch 4/60  Step 20/184  loss=0.6540  grad=0.037  ssim=0.238  freq=0.008
+  Epoch 4/60  Step 40/184  loss=0.6035  grad=0.035  ssim=0.217  freq=0.007
+  Epoch 4/60  Step 60/184  loss=0.6186  grad=0.035  ssim=0.224  freq=0.007
+  Epoch 4/60  Step 80/184  loss=0.5186  grad=0.029  ssim=0.190  freq=0.006
+  Epoch 4/60  Step 100/184  loss=0.4719  grad=0.026  ssim=0.180  freq=0.005
+  Epoch 4/60  Step 120/184  loss=0.6891  grad=0.041  ssim=0.234  freq=0.008
+  Epoch 4/60  Step 140/184  loss=0.6329  grad=0.035  ssim=0.239  freq=0.007
+  Epoch 4/60  Step 160/184  loss=0.5704  grad=0.035  ssim=0.183  freq=0.007
+  Epoch 4/60  Step 180/184  loss=0.6569  grad=0.039  ssim=0.221  freq=0.008
+Epoch 0004  avg_loss=0.6098  time=112.7s  lr=9.89e-05
+  Epoch 5/60  Step 20/184  loss=0.5643  grad=0.031  ssim=0.216  freq=0.006
+  Epoch 5/60  Step 40/184  loss=0.5080  grad=0.025  ssim=0.219  freq=0.006
+  Epoch 5/60  Step 60/184  loss=0.5980  grad=0.035  ssim=0.209  freq=0.007
+  Epoch 5/60  Step 80/184  loss=0.6260  grad=0.035  ssim=0.235  freq=0.007
+  Epoch 5/60  Step 100/184  loss=0.7913  grad=0.050  ssim=0.244  freq=0.009
+  Epoch 5/60  Step 120/184  loss=0.4356  grad=0.024  ssim=0.169  freq=0.005
+  Epoch 5/60  Step 140/184  loss=0.5785  grad=0.031  ssim=0.231  freq=0.006
+  Epoch 5/60  Step 160/184  loss=0.6390  grad=0.036  ssim=0.229  freq=0.007
+  Epoch 5/60  Step 180/184  loss=0.6191  grad=0.034  ssim=0.234  freq=0.007
+Epoch 0005  avg_loss=0.6017  time=112.7s  lr=9.83e-05
+  Epoch 6/60  Step 20/184  loss=0.5496  grad=0.030  ssim=0.206  freq=0.006
+  Epoch 6/60  Step 40/184  loss=0.9383  grad=0.059  ssim=0.296  freq=0.011
+  Epoch 6/60  Step 60/184  loss=0.6683  grad=0.038  ssim=0.247  freq=0.008
+  Epoch 6/60  Step 80/184  loss=0.6001  grad=0.035  ssim=0.211  freq=0.007
+  Epoch 6/60  Step 100/184  loss=0.5912  grad=0.030  ssim=0.245  freq=0.006
+  Epoch 6/60  Step 120/184  loss=0.6731  grad=0.041  ssim=0.222  freq=0.008
+  Epoch 6/60  Step 140/184  loss=0.6614  grad=0.039  ssim=0.222  freq=0.008
+  Epoch 6/60  Step 160/184  loss=0.4898  grad=0.026  ssim=0.190  freq=0.005
+  Epoch 6/60  Step 180/184  loss=0.6718  grad=0.039  ssim=0.237  freq=0.008
+Epoch 0006  avg_loss=0.5860  time=112.8s  lr=9.76e-05
+  Epoch 7/60  Step 20/184  loss=0.4933  grad=0.026  ssim=0.200  freq=0.006
+  Epoch 7/60  Step 40/184  loss=0.4610  grad=0.023  ssim=0.203  freq=0.005
+  Epoch 7/60  Step 60/184  loss=0.5434  grad=0.029  ssim=0.216  freq=0.006
+  Epoch 7/60  Step 80/184  loss=0.5411  grad=0.029  ssim=0.216  freq=0.006
+  Epoch 7/60  Step 100/184  loss=0.6706  grad=0.038  ssim=0.241  freq=0.008
+  Epoch 7/60  Step 120/184  loss=0.7028  grad=0.042  ssim=0.236  freq=0.008
+  Epoch 7/60  Step 140/184  loss=0.5877  grad=0.034  ssim=0.205  freq=0.007
+  Epoch 7/60  Step 160/184  loss=0.6162  grad=0.036  ssim=0.211  freq=0.007
+  Epoch 7/60  Step 180/184  loss=0.5569  grad=0.032  ssim=0.203  freq=0.006
+Epoch 0007  avg_loss=0.5826  time=112.7s  lr=9.67e-05
+  Epoch 8/60  Step 20/184  loss=0.5099  grad=0.028  ssim=0.196  freq=0.006
+  Epoch 8/60  Step 40/184  loss=0.6767  grad=0.042  ssim=0.212  freq=0.008
+  Epoch 8/60  Step 60/184  loss=0.5328  grad=0.025  ssim=0.239  freq=0.006
+  Epoch 8/60  Step 80/184  loss=0.5817  grad=0.034  ssim=0.202  freq=0.007
+  Epoch 8/60  Step 100/184  loss=0.5975  grad=0.032  ssim=0.238  freq=0.007
+  Epoch 8/60  Step 120/184  loss=0.5072  grad=0.026  ssim=0.207  freq=0.005
+  Epoch 8/60  Step 140/184  loss=0.3767  grad=0.019  ssim=0.161  freq=0.004
+  Epoch 8/60  Step 160/184  loss=0.6778  grad=0.041  ssim=0.221  freq=0.008
+  Epoch 8/60  Step 180/184  loss=0.4883  grad=0.025  ssim=0.208  freq=0.005
+Epoch 0008  avg_loss=0.5718  time=112.8s  lr=9.57e-05
+  Epoch 9/60  Step 20/184  loss=0.6248  grad=0.035  ssim=0.231  freq=0.007
+  Epoch 9/60  Step 40/184  loss=0.4807  grad=0.024  ssim=0.207  freq=0.005
+  Epoch 9/60  Step 60/184  loss=0.4592  grad=0.022  ssim=0.204  freq=0.005
+  Epoch 9/60  Step 80/184  loss=0.7390  grad=0.044  ssim=0.253  freq=0.009
+  Epoch 9/60  Step 100/184  loss=0.5949  grad=0.034  ssim=0.212  freq=0.007
+  Epoch 9/60  Step 120/184  loss=0.5229  grad=0.025  ssim=0.236  freq=0.006
+  Epoch 9/60  Step 140/184  loss=0.5739  grad=0.030  ssim=0.239  freq=0.006
+  Epoch 9/60  Step 160/184  loss=0.5703  grad=0.028  ssim=0.252  freq=0.006
+  Epoch 9/60  Step 180/184  loss=0.5597  grad=0.030  ssim=0.224  freq=0.007
+Epoch 0009  avg_loss=0.5619  time=112.8s  lr=9.46e-05
+  Epoch 10/60  Step 20/184  loss=0.4849  grad=0.023  ssim=0.219  freq=0.005
+  Epoch 10/60  Step 40/184  loss=0.5494  grad=0.027  ssim=0.234  freq=0.006
+  Epoch 10/60  Step 60/184  loss=0.8723  grad=0.055  ssim=0.263  freq=0.010
+  Epoch 10/60  Step 80/184  loss=0.5355  grad=0.029  ssim=0.201  freq=0.006
+  Epoch 10/60  Step 100/184  loss=0.5622  grad=0.029  ssim=0.230  freq=0.007
+  Epoch 10/60  Step 120/184  loss=0.4064  grad=0.020  ssim=0.174  freq=0.005
+  Epoch 10/60  Step 140/184  loss=0.6090  grad=0.035  ssim=0.220  freq=0.007
+  Epoch 10/60  Step 160/184  loss=0.6851  grad=0.041  ssim=0.228  freq=0.008
+  Epoch 10/60  Step 180/184  loss=0.6455  grad=0.037  ssim=0.233  freq=0.008
+Epoch 0010  avg_loss=0.5684  time=112.8s  lr=9.34e-05
+  Checkpoint saved → /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_ep0010.pth
+  Epoch 11/60  Step 20/184  loss=0.5211  grad=0.025  ssim=0.228  freq=0.006
+  Epoch 11/60  Step 40/184  loss=0.5584  grad=0.029  ssim=0.223  freq=0.007
+  Epoch 11/60  Step 60/184  loss=0.6385  grad=0.035  ssim=0.251  freq=0.007
+  Epoch 11/60  Step 80/184  loss=0.4420  grad=0.023  ssim=0.185  freq=0.005
+  Epoch 11/60  Step 100/184  loss=0.9268  grad=0.058  ssim=0.294  freq=0.011
+  Epoch 11/60  Step 120/184  loss=0.5106  grad=0.029  ssim=0.186  freq=0.006
+  Epoch 11/60  Step 140/184  loss=0.6458  grad=0.037  ssim=0.238  freq=0.008
+  Epoch 11/60  Step 160/184  loss=0.5547  grad=0.029  ssim=0.223  freq=0.006
+  Epoch 11/60  Step 180/184  loss=0.6655  grad=0.039  ssim=0.231  freq=0.008
+Epoch 0011  avg_loss=0.5669  time=112.8s  lr=9.20e-05
+  Epoch 12/60  Step 20/184  loss=0.5596  grad=0.030  ssim=0.223  freq=0.006
+  Epoch 12/60  Step 40/184  loss=0.5782  grad=0.033  ssim=0.205  freq=0.007
+  Epoch 12/60  Step 60/184  loss=0.5837  grad=0.032  ssim=0.219  freq=0.007
+  Epoch 12/60  Step 80/184  loss=0.3935  grad=0.022  ssim=0.145  freq=0.004
+  Epoch 12/60  Step 100/184  loss=0.6291  grad=0.033  ssim=0.255  freq=0.007
+  Epoch 12/60  Step 120/184  loss=0.4986  grad=0.025  ssim=0.211  freq=0.006
+  Epoch 12/60  Step 140/184  loss=0.4897  grad=0.024  ssim=0.212  freq=0.005
+  Epoch 12/60  Step 160/184  loss=0.5532  grad=0.030  ssim=0.210  freq=0.007
+  Epoch 12/60  Step 180/184  loss=0.6380  grad=0.036  ssim=0.238  freq=0.007
+Epoch 0012  avg_loss=0.5534  time=112.8s  lr=9.05e-05
+  Epoch 13/60  Step 20/184  loss=0.6826  grad=0.039  ssim=0.247  freq=0.008
+  Epoch 13/60  Step 40/184  loss=0.5546  grad=0.029  ssim=0.221  freq=0.006
+  Epoch 13/60  Step 60/184  loss=0.6061  grad=0.032  ssim=0.243  freq=0.007
+  Epoch 13/60  Step 80/184  loss=0.4367  grad=0.022  ssim=0.191  freq=0.005
+  Epoch 13/60  Step 100/184  loss=0.5942  grad=0.031  ssim=0.244  freq=0.007
+  Epoch 13/60  Step 120/184  loss=0.6688  grad=0.037  ssim=0.244  freq=0.008
+  Epoch 13/60  Step 140/184  loss=0.5882  grad=0.030  ssim=0.241  freq=0.007
+  Epoch 13/60  Step 160/184  loss=0.5981  grad=0.032  ssim=0.237  freq=0.007
+  Epoch 13/60  Step 180/184  loss=0.5585  grad=0.031  ssim=0.213  freq=0.006
+Epoch 0013  avg_loss=0.5587  time=112.8s  lr=8.90e-05
+  Epoch 14/60  Step 20/184  loss=0.4622  grad=0.022  ssim=0.206  freq=0.005
+  Epoch 14/60  Step 40/184  loss=0.5072  grad=0.028  ssim=0.185  freq=0.006
+  Epoch 14/60  Step 60/184  loss=0.4653  grad=0.024  ssim=0.188  freq=0.005
+  Epoch 14/60  Step 80/184  loss=0.5736  grad=0.032  ssim=0.210  freq=0.007
+  Epoch 14/60  Step 100/184  loss=0.7652  grad=0.045  ssim=0.262  freq=0.009
+  Epoch 14/60  Step 120/184  loss=0.5165  grad=0.025  ssim=0.228  freq=0.006
+  Epoch 14/60  Step 140/184  loss=0.5234  grad=0.030  ssim=0.187  freq=0.006
+  Epoch 14/60  Step 160/184  loss=0.6037  grad=0.033  ssim=0.230  freq=0.007
+  Epoch 14/60  Step 180/184  loss=0.5364  grad=0.030  ssim=0.202  freq=0.006
+Epoch 0014  avg_loss=0.5527  time=112.8s  lr=8.73e-05
+  Epoch 15/60  Step 20/184  loss=0.6070  grad=0.033  ssim=0.235  freq=0.007
+  Epoch 15/60  Step 40/184  loss=0.5178  grad=0.026  ssim=0.216  freq=0.006
+  Epoch 15/60  Step 60/184  loss=0.5275  grad=0.025  ssim=0.239  freq=0.006
+  Epoch 15/60  Step 80/184  loss=0.4214  grad=0.023  ssim=0.164  freq=0.005
+  Epoch 15/60  Step 100/184  loss=0.6226  grad=0.033  ssim=0.249  freq=0.007
+  Epoch 15/60  Step 120/184  loss=0.4875  grad=0.023  ssim=0.220  freq=0.005
+  Epoch 15/60  Step 140/184  loss=0.4968  grad=0.025  ssim=0.206  freq=0.005
+  Epoch 15/60  Step 160/184  loss=0.5905  grad=0.032  ssim=0.227  freq=0.007
+  Epoch 15/60  Step 180/184  loss=0.5561  grad=0.028  ssim=0.230  freq=0.006
+Epoch 0015  avg_loss=0.5456  time=112.8s  lr=8.55e-05
+  Epoch 16/60  Step 20/184  loss=0.5147  grad=0.028  ssim=0.195  freq=0.006
+  Epoch 16/60  Step 40/184  loss=0.5072  grad=0.026  ssim=0.205  freq=0.006
+  Epoch 16/60  Step 60/184  loss=0.4324  grad=0.023  ssim=0.172  freq=0.005
+  Epoch 16/60  Step 80/184  loss=0.4920  grad=0.026  ssim=0.198  freq=0.006
+  Epoch 16/60  Step 100/184  loss=0.6342  grad=0.034  ssim=0.253  freq=0.007
+  Epoch 16/60  Step 120/184  loss=0.5501  grad=0.028  ssim=0.230  freq=0.006
+  Epoch 16/60  Step 140/184  loss=0.4863  grad=0.023  ssim=0.223  freq=0.005
+  Epoch 16/60  Step 160/184  loss=0.5115  grad=0.024  ssim=0.233  freq=0.006
+  Epoch 16/60  Step 180/184  loss=0.4854  grad=0.023  ssim=0.222  freq=0.005
+Epoch 0016  avg_loss=0.5470  time=112.7s  lr=8.36e-05
+  Epoch 17/60  Step 20/184  loss=0.5116  grad=0.024  ssim=0.232  freq=0.006
+  Epoch 17/60  Step 40/184  loss=0.5705  grad=0.032  ssim=0.214  freq=0.007
+  Epoch 17/60  Step 60/184  loss=0.4865  grad=0.024  ssim=0.212  freq=0.006
+  Epoch 17/60  Step 80/184  loss=0.5306  grad=0.026  ssim=0.232  freq=0.006
+  Epoch 17/60  Step 100/184  loss=0.6302  grad=0.034  ssim=0.243  freq=0.007
+  Epoch 17/60  Step 120/184  loss=0.4851  grad=0.024  ssim=0.207  freq=0.005
+  Epoch 17/60  Step 140/184  loss=0.5262  grad=0.025  ssim=0.231  freq=0.006
+  Epoch 17/60  Step 160/184  loss=0.5522  grad=0.028  ssim=0.235  freq=0.007
+  Epoch 17/60  Step 180/184  loss=0.4935  grad=0.023  ssim=0.222  freq=0.006
+Epoch 0017  avg_loss=0.5455  time=112.7s  lr=8.17e-05
+  Epoch 18/60  Step 20/184  loss=0.6246  grad=0.032  ssim=0.256  freq=0.007
+  Epoch 18/60  Step 40/184  loss=0.5458  grad=0.026  ssim=0.242  freq=0.006
+  Epoch 18/60  Step 60/184  loss=0.5408  grad=0.026  ssim=0.242  freq=0.006
+  Epoch 18/60  Step 80/184  loss=0.5709  grad=0.031  ssim=0.221  freq=0.007
+  Epoch 18/60  Step 100/184  loss=0.4337  grad=0.017  ssim=0.228  freq=0.004
+  Epoch 18/60  Step 120/184  loss=0.4764  grad=0.022  ssim=0.223  freq=0.005
+  Epoch 18/60  Step 140/184  loss=0.5264  grad=0.024  ssim=0.244  freq=0.005
+  Epoch 18/60  Step 160/184  loss=0.5526  grad=0.032  ssim=0.195  freq=0.007
+  Epoch 18/60  Step 180/184  loss=0.5550  grad=0.033  ssim=0.188  freq=0.007
+Epoch 0018  avg_loss=0.5472  time=112.8s  lr=7.96e-05
+  Epoch 19/60  Step 20/184  loss=0.5335  grad=0.027  ssim=0.223  freq=0.007
+  Epoch 19/60  Step 40/184  loss=0.5894  grad=0.032  ssim=0.225  freq=0.007
+  Epoch 19/60  Step 60/184  loss=0.6372  grad=0.034  ssim=0.250  freq=0.008
+  Epoch 19/60  Step 80/184  loss=0.4506  grad=0.019  ssim=0.230  freq=0.004
+  Epoch 19/60  Step 100/184  loss=0.6221  grad=0.033  ssim=0.248  freq=0.007
+  Epoch 19/60  Step 120/184  loss=0.5166  grad=0.028  ssim=0.203  freq=0.006
+  Epoch 19/60  Step 140/184  loss=0.5426  grad=0.026  ssim=0.244  freq=0.006
+  Epoch 19/60  Step 160/184  loss=0.4651  grad=0.023  ssim=0.200  freq=0.005
+  Epoch 19/60  Step 180/184  loss=0.4921  grad=0.023  ssim=0.224  freq=0.006
+Epoch 0019  avg_loss=0.5417  time=112.8s  lr=7.75e-05
+  Epoch 20/60  Step 20/184  loss=0.6259  grad=0.033  ssim=0.253  freq=0.007
+  Epoch 20/60  Step 40/184  loss=0.5464  grad=0.024  ssim=0.266  freq=0.005
+  Epoch 20/60  Step 60/184  loss=0.5180  grad=0.026  ssim=0.215  freq=0.006
+  Epoch 20/60  Step 80/184  loss=0.4400  grad=0.020  ssim=0.207  freq=0.005
+  Epoch 20/60  Step 100/184  loss=0.5179  grad=0.024  ssim=0.236  freq=0.006
+  Epoch 20/60  Step 120/184  loss=0.4425  grad=0.020  ssim=0.205  freq=0.005
+  Epoch 20/60  Step 140/184  loss=0.7232  grad=0.042  ssim=0.254  freq=0.009
+  Epoch 20/60  Step 160/184  loss=0.5941  grad=0.030  ssim=0.252  freq=0.007
+  Epoch 20/60  Step 180/184  loss=0.5580  grad=0.028  ssim=0.231  freq=0.007
+Epoch 0020  avg_loss=0.5362  time=112.8s  lr=7.52e-05
+  Checkpoint saved → /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_ep0020.pth
+  Epoch 21/60  Step 20/184  loss=0.4355  grad=0.021  ssim=0.190  freq=0.005
+  Epoch 21/60  Step 40/184  loss=0.5316  grad=0.027  ssim=0.216  freq=0.007
+  Epoch 21/60  Step 60/184  loss=0.4876  grad=0.023  ssim=0.215  freq=0.005
+  Epoch 21/60  Step 80/184  loss=0.5358  grad=0.026  ssim=0.235  freq=0.006
+  Epoch 21/60  Step 100/184  loss=0.5345  grad=0.028  ssim=0.217  freq=0.006
+  Epoch 21/60  Step 120/184  loss=0.5570  grad=0.029  ssim=0.221  freq=0.007
+  Epoch 21/60  Step 140/184  loss=0.5163  grad=0.025  ssim=0.230  freq=0.006
+  Epoch 21/60  Step 160/184  loss=0.6478  grad=0.037  ssim=0.234  freq=0.008
+  Epoch 21/60  Step 180/184  loss=0.6817  grad=0.039  ssim=0.240  freq=0.009
+Epoch 0021  avg_loss=0.5345  time=112.8s  lr=7.30e-05
+  Epoch 22/60  Step 20/184  loss=0.4896  grad=0.027  ssim=0.180  freq=0.006
+  Epoch 22/60  Step 40/184  loss=0.5131  grad=0.025  ssim=0.226  freq=0.006
+  Epoch 22/60  Step 60/184  loss=0.5474  grad=0.028  ssim=0.231  freq=0.007
+  Epoch 22/60  Step 80/184  loss=0.5515  grad=0.029  ssim=0.223  freq=0.007
+  Epoch 22/60  Step 100/184  loss=0.5014  grad=0.022  ssim=0.241  freq=0.005
+  Epoch 22/60  Step 120/184  loss=0.4386  grad=0.022  ssim=0.186  freq=0.005
+  Epoch 22/60  Step 140/184  loss=0.4959  grad=0.025  ssim=0.212  freq=0.006
+  Epoch 22/60  Step 160/184  loss=0.5317  grad=0.028  ssim=0.211  freq=0.007
+  Epoch 22/60  Step 180/184  loss=0.5584  grad=0.029  ssim=0.225  freq=0.007
+Epoch 0022  avg_loss=0.5354  time=112.7s  lr=7.06e-05
+  Epoch 23/60  Step 20/184  loss=0.6248  grad=0.030  ssim=0.276  freq=0.007
+  Epoch 23/60  Step 40/184  loss=0.4693  grad=0.023  ssim=0.202  freq=0.005
+  Epoch 23/60  Step 60/184  loss=0.5088  grad=0.024  ssim=0.228  freq=0.006
+  Epoch 23/60  Step 80/184  loss=0.4627  grad=0.022  ssim=0.208  freq=0.005
+  Epoch 23/60  Step 100/184  loss=0.4907  grad=0.024  ssim=0.209  freq=0.006
+  Epoch 23/60  Step 120/184  loss=0.5507  grad=0.031  ssim=0.205  freq=0.007
+  Epoch 23/60  Step 140/184  loss=0.4227  grad=0.018  ssim=0.207  freq=0.004
+  Epoch 23/60  Step 160/184  loss=0.3378  grad=0.016  ssim=0.151  freq=0.003
+  Epoch 23/60  Step 180/184  loss=0.4318  grad=0.022  ssim=0.183  freq=0.005
+Epoch 0023  avg_loss=0.5323  time=112.8s  lr=6.82e-05
+  Epoch 24/60  Step 20/184  loss=0.5453  grad=0.029  ssim=0.216  freq=0.007
+  Epoch 24/60  Step 40/184  loss=0.5286  grad=0.027  ssim=0.223  freq=0.006
+  Epoch 24/60  Step 60/184  loss=0.4934  grad=0.024  ssim=0.218  freq=0.006
+  Epoch 24/60  Step 80/184  loss=0.4861  grad=0.022  ssim=0.224  freq=0.006
+  Epoch 24/60  Step 100/184  loss=0.7601  grad=0.045  ssim=0.260  freq=0.009
+  Epoch 24/60  Step 120/184  loss=0.4815  grad=0.023  ssim=0.217  freq=0.006
+  Epoch 24/60  Step 140/184  loss=0.4043  grad=0.020  ssim=0.172  freq=0.004
+  Epoch 24/60  Step 160/184  loss=0.6631  grad=0.037  ssim=0.242  freq=0.008
+  Epoch 24/60  Step 180/184  loss=0.5644  grad=0.031  ssim=0.212  freq=0.007
+Epoch 0024  avg_loss=0.5302  time=112.8s  lr=6.58e-05
+  Epoch 25/60  Step 20/184  loss=0.3963  grad=0.016  ssim=0.208  freq=0.004
+  Epoch 25/60  Step 40/184  loss=0.4111  grad=0.018  ssim=0.195  freq=0.004
+  Epoch 25/60  Step 60/184  loss=0.5209  grad=0.029  ssim=0.194  freq=0.007
+  Epoch 25/60  Step 80/184  loss=0.5605  grad=0.030  ssim=0.221  freq=0.007
+  Epoch 25/60  Step 100/184  loss=0.4613  grad=0.022  ssim=0.210  freq=0.005
+  Epoch 25/60  Step 120/184  loss=0.4151  grad=0.018  ssim=0.203  freq=0.005
+  Epoch 25/60  Step 140/184  loss=0.4026  grad=0.019  ssim=0.184  freq=0.005
+  Epoch 25/60  Step 160/184  loss=0.6161  grad=0.034  ssim=0.230  freq=0.008
+  Epoch 25/60  Step 180/184  loss=0.4219  grad=0.018  ssim=0.206  freq=0.004
+Epoch 0025  avg_loss=0.5255  time=112.8s  lr=6.33e-05
+  Epoch 26/60  Step 20/184  loss=0.5145  grad=0.026  ssim=0.221  freq=0.006
+  Epoch 26/60  Step 40/184  loss=0.5322  grad=0.027  ssim=0.224  freq=0.006
+  Epoch 26/60  Step 60/184  loss=0.5880  grad=0.030  ssim=0.245  freq=0.007
+  Epoch 26/60  Step 80/184  loss=0.5016  grad=0.026  ssim=0.207  freq=0.006
+  Epoch 26/60  Step 100/184  loss=0.5704  grad=0.030  ssim=0.228  freq=0.007
+  Epoch 26/60  Step 120/184  loss=0.5254  grad=0.024  ssim=0.244  freq=0.006
+  Epoch 26/60  Step 140/184  loss=0.5650  grad=0.031  ssim=0.212  freq=0.007
+  Epoch 26/60  Step 160/184  loss=0.4846  grad=0.025  ssim=0.202  freq=0.005
+  Epoch 26/60  Step 180/184  loss=0.4837  grad=0.021  ssim=0.232  freq=0.005
+Epoch 0026  avg_loss=0.5304  time=112.8s  lr=6.08e-05
+  Epoch 27/60  Step 20/184  loss=0.6463  grad=0.035  ssim=0.249  freq=0.008
+  Epoch 27/60  Step 40/184  loss=0.4097  grad=0.016  ssim=0.215  freq=0.004
+  Epoch 27/60  Step 60/184  loss=0.5610  grad=0.030  ssim=0.217  freq=0.007
+  Epoch 27/60  Step 80/184  loss=0.4937  grad=0.023  ssim=0.226  freq=0.005
+  Epoch 27/60  Step 100/184  loss=0.5722  grad=0.027  ssim=0.260  freq=0.006
+  Epoch 27/60  Step 120/184  loss=0.4930  grad=0.023  ssim=0.221  freq=0.005
+  Epoch 27/60  Step 140/184  loss=0.4993  grad=0.021  ssim=0.246  freq=0.005
+  Epoch 27/60  Step 160/184  loss=0.4406  grad=0.018  ssim=0.231  freq=0.004
+  Epoch 27/60  Step 180/184  loss=0.4119  grad=0.019  ssim=0.194  freq=0.005
+Epoch 0027  avg_loss=0.5282  time=112.8s  lr=5.82e-05
+  Epoch 28/60  Step 20/184  loss=0.5520  grad=0.029  ssim=0.223  freq=0.007
+  Epoch 28/60  Step 40/184  loss=0.5215  grad=0.026  ssim=0.227  freq=0.006
+  Epoch 28/60  Step 60/184  loss=0.4901  grad=0.023  ssim=0.223  freq=0.005
+  Epoch 28/60  Step 80/184  loss=0.5177  grad=0.026  ssim=0.215  freq=0.006
+  Epoch 28/60  Step 100/184  loss=0.5058  grad=0.027  ssim=0.199  freq=0.006
+  Epoch 28/60  Step 120/184  loss=0.5656  grad=0.030  ssim=0.227  freq=0.007
+  Epoch 28/60  Step 140/184  loss=0.5770  grad=0.028  ssim=0.251  freq=0.006
+  Epoch 28/60  Step 160/184  loss=0.4386  grad=0.021  ssim=0.194  freq=0.005
+  Epoch 28/60  Step 180/184  loss=0.5705  grad=0.030  ssim=0.227  freq=0.007
+Epoch 0028  avg_loss=0.5229  time=112.7s  lr=5.57e-05
+  Epoch 29/60  Step 20/184  loss=0.5726  grad=0.026  ssim=0.267  freq=0.007
+  Epoch 29/60  Step 40/184  loss=0.4189  grad=0.018  ssim=0.211  freq=0.004
+  Epoch 29/60  Step 60/184  loss=0.5400  grad=0.026  ssim=0.238  freq=0.006
+  Epoch 29/60  Step 80/184  loss=0.5182  grad=0.026  ssim=0.224  freq=0.006
+  Epoch 29/60  Step 100/184  loss=0.5416  grad=0.025  ssim=0.246  freq=0.006
+  Epoch 29/60  Step 120/184  loss=0.4195  grad=0.022  ssim=0.166  freq=0.005
+  Epoch 29/60  Step 140/184  loss=0.6271  grad=0.037  ssim=0.214  freq=0.008
+  Epoch 29/60  Step 160/184  loss=0.5049  grad=0.022  ssim=0.246  freq=0.005
+  Epoch 29/60  Step 180/184  loss=0.6179  grad=0.035  ssim=0.228  freq=0.007
+Epoch 0029  avg_loss=0.5237  time=112.8s  lr=5.31e-05
+  Epoch 30/60  Step 20/184  loss=0.5940  grad=0.030  ssim=0.251  freq=0.007
+  Epoch 30/60  Step 40/184  loss=0.4318  grad=0.022  ssim=0.180  freq=0.005
+  Epoch 30/60  Step 60/184  loss=0.5205  grad=0.024  ssim=0.239  freq=0.006
+  Epoch 30/60  Step 80/184  loss=0.5905  grad=0.033  ssim=0.222  freq=0.007
+  Epoch 30/60  Step 100/184  loss=0.3638  grad=0.015  ssim=0.183  freq=0.004
+  Epoch 30/60  Step 120/184  loss=0.4765  grad=0.024  ssim=0.204  freq=0.006
+  Epoch 30/60  Step 140/184  loss=0.6614  grad=0.039  ssim=0.220  freq=0.009
+  Epoch 30/60  Step 160/184  loss=0.5230  grad=0.026  ssim=0.221  freq=0.007
+  Epoch 30/60  Step 180/184  loss=0.4345  grad=0.021  ssim=0.190  freq=0.005
+Epoch 0030  avg_loss=0.5241  time=112.8s  lr=5.05e-05
+  Checkpoint saved → /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_ep0030.pth
+  Epoch 31/60  Step 20/184  loss=0.5702  grad=0.032  ssim=0.214  freq=0.007
+  Epoch 31/60  Step 40/184  loss=0.4670  grad=0.020  ssim=0.232  freq=0.005
+  Epoch 31/60  Step 60/184  loss=0.4357  grad=0.021  ssim=0.196  freq=0.005
+  Epoch 31/60  Step 80/184  loss=0.5154  grad=0.024  ssim=0.242  freq=0.006
+  Epoch 31/60  Step 100/184  loss=0.4986  grad=0.025  ssim=0.213  freq=0.006
+  Epoch 31/60  Step 120/184  loss=0.4327  grad=0.018  ssim=0.220  freq=0.004
+  Epoch 31/60  Step 140/184  loss=0.5250  grad=0.025  ssim=0.233  freq=0.006
+  Epoch 31/60  Step 160/184  loss=0.6114  grad=0.035  ssim=0.214  freq=0.008
+  Epoch 31/60  Step 180/184  loss=0.4596  grad=0.020  ssim=0.219  freq=0.005
+Epoch 0031  avg_loss=0.5205  time=112.7s  lr=4.79e-05
+  Epoch 32/60  Step 20/184  loss=0.5115  grad=0.025  ssim=0.221  freq=0.006
+  Epoch 32/60  Step 40/184  loss=0.4804  grad=0.022  ssim=0.218  freq=0.006
+  Epoch 32/60  Step 60/184  loss=0.4913  grad=0.025  ssim=0.206  freq=0.006
+  Epoch 32/60  Step 80/184  loss=0.4543  grad=0.020  ssim=0.216  freq=0.005
+  Epoch 32/60  Step 100/184  loss=0.5734  grad=0.027  ssim=0.255  freq=0.007
+  Epoch 32/60  Step 120/184  loss=0.5907  grad=0.030  ssim=0.240  freq=0.007
+  Epoch 32/60  Step 140/184  loss=0.4636  grad=0.022  ssim=0.212  freq=0.005
+  Epoch 32/60  Step 160/184  loss=0.5328  grad=0.027  ssim=0.217  freq=0.007
+  Epoch 32/60  Step 180/184  loss=0.4628  grad=0.020  ssim=0.230  freq=0.005
+Epoch 0032  avg_loss=0.5231  time=112.8s  lr=4.53e-05
+  Epoch 33/60  Step 20/184  loss=0.4874  grad=0.025  ssim=0.199  freq=0.006
+  Epoch 33/60  Step 40/184  loss=0.6417  grad=0.036  ssim=0.237  freq=0.008
+  Epoch 33/60  Step 60/184  loss=0.6007  grad=0.032  ssim=0.238  freq=0.008
+  Epoch 33/60  Step 80/184  loss=0.4972  grad=0.023  ssim=0.228  freq=0.006
+  Epoch 33/60  Step 100/184  loss=0.5812  grad=0.031  ssim=0.229  freq=0.007
+  Epoch 33/60  Step 120/184  loss=0.4902  grad=0.025  ssim=0.198  freq=0.006
+  Epoch 33/60  Step 140/184  loss=0.5546  grad=0.027  ssim=0.240  freq=0.006
+  Epoch 33/60  Step 160/184  loss=0.5738  grad=0.031  ssim=0.221  freq=0.007
+  Epoch 33/60  Step 180/184  loss=0.5106  grad=0.023  ssim=0.242  freq=0.005
+Epoch 0033  avg_loss=0.5223  time=112.8s  lr=4.28e-05
+  Epoch 34/60  Step 20/184  loss=0.4613  grad=0.019  ssim=0.232  freq=0.005
+  Epoch 34/60  Step 40/184  loss=0.4907  grad=0.026  ssim=0.198  freq=0.006
+  Epoch 34/60  Step 60/184  loss=0.5271  grad=0.026  ssim=0.222  freq=0.007
+  Epoch 34/60  Step 80/184  loss=0.6246  grad=0.032  ssim=0.258  freq=0.007
+  Epoch 34/60  Step 100/184  loss=0.6335  grad=0.033  ssim=0.259  freq=0.007
+  Epoch 34/60  Step 120/184  loss=0.5472  grad=0.028  ssim=0.222  freq=0.007
+  Epoch 34/60  Step 140/184  loss=0.5517  grad=0.026  ssim=0.244  freq=0.007
+  Epoch 34/60  Step 160/184  loss=0.5030  grad=0.024  ssim=0.225  freq=0.006
+  Epoch 34/60  Step 180/184  loss=0.4748  grad=0.023  ssim=0.204  freq=0.006
+Epoch 0034  avg_loss=0.5194  time=112.8s  lr=4.02e-05
+  Epoch 35/60  Step 20/184  loss=0.4674  grad=0.020  ssim=0.234  freq=0.005
+  Epoch 35/60  Step 40/184  loss=0.6101  grad=0.032  ssim=0.242  freq=0.007
+  Epoch 35/60  Step 60/184  loss=0.4701  grad=0.022  ssim=0.211  freq=0.005
+  Epoch 35/60  Step 80/184  loss=0.4549  grad=0.020  ssim=0.220  freq=0.005
+  Epoch 35/60  Step 100/184  loss=0.4882  grad=0.024  ssim=0.209  freq=0.005
+  Epoch 35/60  Step 120/184  loss=0.5790  grad=0.030  ssim=0.235  freq=0.007
+  Epoch 35/60  Step 140/184  loss=0.6339  grad=0.034  ssim=0.246  freq=0.008
+  Epoch 35/60  Step 160/184  loss=0.6216  grad=0.033  ssim=0.241  freq=0.008
+  Epoch 35/60  Step 180/184  loss=0.6188  grad=0.034  ssim=0.230  freq=0.008
+Epoch 0035  avg_loss=0.5219  time=112.8s  lr=3.77e-05
+  Epoch 36/60  Step 20/184  loss=0.5244  grad=0.029  ssim=0.196  freq=0.006
+  Epoch 36/60  Step 40/184  loss=0.5153  grad=0.026  ssim=0.218  freq=0.006
+  Epoch 36/60  Step 60/184  loss=0.6387  grad=0.031  ssim=0.274  freq=0.008
+  Epoch 36/60  Step 80/184  loss=0.5205  grad=0.025  ssim=0.228  freq=0.006
+  Epoch 36/60  Step 100/184  loss=0.6415  grad=0.036  ssim=0.230  freq=0.009
+  Epoch 36/60  Step 120/184  loss=0.5273  grad=0.026  ssim=0.222  freq=0.006
+  Epoch 36/60  Step 140/184  loss=0.4542  grad=0.020  ssim=0.223  freq=0.005
+  Epoch 36/60  Step 160/184  loss=0.4763  grad=0.023  ssim=0.207  freq=0.005
+  Epoch 36/60  Step 180/184  loss=0.5221  grad=0.029  ssim=0.200  freq=0.006
+Epoch 0036  avg_loss=0.5178  time=112.8s  lr=3.52e-05
+  Epoch 37/60  Step 20/184  loss=0.5700  grad=0.030  ssim=0.228  freq=0.007
+  Epoch 37/60  Step 40/184  loss=0.6110  grad=0.032  ssim=0.250  freq=0.008
+  Epoch 37/60  Step 60/184  loss=0.5663  grad=0.028  ssim=0.236  freq=0.007
+  Epoch 37/60  Step 80/184  loss=0.5434  grad=0.028  ssim=0.223  freq=0.007
+  Epoch 37/60  Step 100/184  loss=0.5289  grad=0.027  ssim=0.218  freq=0.007
+  Epoch 37/60  Step 120/184  loss=0.5109  grad=0.024  ssim=0.236  freq=0.006
+  Epoch 37/60  Step 140/184  loss=0.3982  grad=0.018  ssim=0.188  freq=0.004
+  Epoch 37/60  Step 160/184  loss=0.5818  grad=0.030  ssim=0.235  freq=0.007
+  Epoch 37/60  Step 180/184  loss=0.4379  grad=0.018  ssim=0.226  freq=0.004
+Epoch 0037  avg_loss=0.5165  time=112.7s  lr=3.28e-05
+  Epoch 38/60  Step 20/184  loss=0.5811  grad=0.029  ssim=0.248  freq=0.007
+  Epoch 38/60  Step 40/184  loss=0.3658  grad=0.016  ssim=0.172  freq=0.004
+  Epoch 38/60  Step 60/184  loss=0.4757  grad=0.022  ssim=0.224  freq=0.005
+  Epoch 38/60  Step 80/184  loss=0.3763  grad=0.017  ssim=0.182  freq=0.004
+  Epoch 38/60  Step 100/184  loss=0.4821  grad=0.021  ssim=0.235  freq=0.005
+  Epoch 38/60  Step 120/184  loss=0.4715  grad=0.021  ssim=0.222  freq=0.005
+  Epoch 38/60  Step 140/184  loss=0.3952  grad=0.019  ssim=0.175  freq=0.005
+  Epoch 38/60  Step 160/184  loss=0.6807  grad=0.037  ssim=0.261  freq=0.008
+  Epoch 38/60  Step 180/184  loss=0.5621  grad=0.032  ssim=0.203  freq=0.007
+Epoch 0038  avg_loss=0.5186  time=112.8s  lr=3.04e-05
+  Epoch 39/60  Step 20/184  loss=0.4715  grad=0.021  ssim=0.221  freq=0.005
+  Epoch 39/60  Step 40/184  loss=0.4651  grad=0.022  ssim=0.211  freq=0.005
+  Epoch 39/60  Step 60/184  loss=0.4883  grad=0.023  ssim=0.223  freq=0.006
+  Epoch 39/60  Step 80/184  loss=0.5501  grad=0.027  ssim=0.240  freq=0.006
+  Epoch 39/60  Step 100/184  loss=0.5099  grad=0.023  ssim=0.240  freq=0.006
+  Epoch 39/60  Step 120/184  loss=0.4671  grad=0.022  ssim=0.208  freq=0.005
+  Epoch 39/60  Step 140/184  loss=0.4796  grad=0.021  ssim=0.231  freq=0.006
+  Epoch 39/60  Step 160/184  loss=0.6268  grad=0.033  ssim=0.249  freq=0.008
+  Epoch 39/60  Step 180/184  loss=0.4627  grad=0.020  ssim=0.227  freq=0.005
+Epoch 0039  avg_loss=0.5159  time=112.8s  lr=2.80e-05
+  Epoch 40/60  Step 20/184  loss=0.6078  grad=0.033  ssim=0.228  freq=0.008
+  Epoch 40/60  Step 40/184  loss=0.5098  grad=0.025  ssim=0.217  freq=0.006
+  Epoch 40/60  Step 60/184  loss=0.7109  grad=0.041  ssim=0.250  freq=0.009
+  Epoch 40/60  Step 80/184  loss=0.6566  grad=0.038  ssim=0.228  freq=0.009
+  Epoch 40/60  Step 100/184  loss=0.5672  grad=0.029  ssim=0.236  freq=0.007
+  Epoch 40/60  Step 120/184  loss=0.4830  grad=0.023  ssim=0.212  freq=0.005
+  Epoch 40/60  Step 140/184  loss=0.4886  grad=0.024  ssim=0.208  freq=0.006
+  Epoch 40/60  Step 160/184  loss=0.5614  grad=0.029  ssim=0.232  freq=0.007
+  Epoch 40/60  Step 180/184  loss=0.4178  grad=0.020  ssim=0.186  freq=0.005
+Epoch 0040  avg_loss=0.5182  time=112.8s  lr=2.58e-05
+  Checkpoint saved → /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_ep0040.pth
+  Epoch 41/60  Step 20/184  loss=0.6715  grad=0.039  ssim=0.235  freq=0.009
+  Epoch 41/60  Step 40/184  loss=0.5087  grad=0.024  ssim=0.224  freq=0.006
+  Epoch 41/60  Step 60/184  loss=0.5181  grad=0.028  ssim=0.202  freq=0.006
+  Epoch 41/60  Step 80/184  loss=0.5585  grad=0.030  ssim=0.212  freq=0.007
+  Epoch 41/60  Step 100/184  loss=0.5690  grad=0.028  ssim=0.242  freq=0.007
+  Epoch 41/60  Step 120/184  loss=0.5125  grad=0.028  ssim=0.193  freq=0.006
+  Epoch 41/60  Step 140/184  loss=0.5542  grad=0.028  ssim=0.236  freq=0.007
+  Epoch 41/60  Step 160/184  loss=0.5147  grad=0.026  ssim=0.215  freq=0.006
+  Epoch 41/60  Step 180/184  loss=0.5031  grad=0.024  ssim=0.226  freq=0.006
+Epoch 0041  avg_loss=0.5113  time=112.8s  lr=2.35e-05
+  Epoch 42/60  Step 20/184  loss=0.5545  grad=0.028  ssim=0.231  freq=0.006
+  Epoch 42/60  Step 40/184  loss=0.4650  grad=0.020  ssim=0.232  freq=0.005
+  Epoch 42/60  Step 60/184  loss=0.5573  grad=0.029  ssim=0.225  freq=0.006
+  Epoch 42/60  Step 80/184  loss=0.4537  grad=0.020  ssim=0.222  freq=0.005
+  Epoch 42/60  Step 100/184  loss=0.5096  grad=0.023  ssim=0.237  freq=0.006
+  Epoch 42/60  Step 120/184  loss=0.5993  grad=0.031  ssim=0.245  freq=0.007
+  Epoch 42/60  Step 140/184  loss=0.5979  grad=0.028  ssim=0.269  freq=0.007
+  Epoch 42/60  Step 160/184  loss=0.4521  grad=0.023  ssim=0.193  freq=0.005
+  Epoch 42/60  Step 180/184  loss=0.5249  grad=0.027  ssim=0.211  freq=0.007
+Epoch 0042  avg_loss=0.5189  time=112.8s  lr=2.14e-05
+  Epoch 43/60  Step 20/184  loss=0.4302  grad=0.020  ssim=0.196  freq=0.005
+  Epoch 43/60  Step 40/184  loss=0.5421  grad=0.025  ssim=0.252  freq=0.006
+  Epoch 43/60  Step 60/184  loss=0.5528  grad=0.027  ssim=0.237  freq=0.006
+  Epoch 43/60  Step 80/184  loss=0.4220  grad=0.019  ssim=0.196  freq=0.005
+  Epoch 43/60  Step 100/184  loss=0.5398  grad=0.029  ssim=0.205  freq=0.007
+  Epoch 43/60  Step 120/184  loss=0.5427  grad=0.028  ssim=0.228  freq=0.006
+  Epoch 43/60  Step 140/184  loss=0.4803  grad=0.022  ssim=0.226  freq=0.005
+  Epoch 43/60  Step 160/184  loss=0.5509  grad=0.027  ssim=0.239  freq=0.006
+  Epoch 43/60  Step 180/184  loss=0.4931  grad=0.024  ssim=0.218  freq=0.006
+Epoch 0043  avg_loss=0.5177  time=112.8s  lr=1.93e-05
+  Epoch 44/60  Step 20/184  loss=0.4539  grad=0.025  ssim=0.168  freq=0.006
+  Epoch 44/60  Step 40/184  loss=0.4701  grad=0.022  ssim=0.211  freq=0.005
+  Epoch 44/60  Step 60/184  loss=0.5045  grad=0.025  ssim=0.215  freq=0.006
+  Epoch 44/60  Step 80/184  loss=0.5174  grad=0.024  ssim=0.237  freq=0.005
+  Epoch 44/60  Step 100/184  loss=0.5364  grad=0.024  ssim=0.258  freq=0.006
+  Epoch 44/60  Step 120/184  loss=0.4999  grad=0.024  ssim=0.220  freq=0.006
+  Epoch 44/60  Step 140/184  loss=0.3822  grad=0.014  ssim=0.212  freq=0.004
+  Epoch 44/60  Step 160/184  loss=0.4215  grad=0.020  ssim=0.191  freq=0.005
+  Epoch 44/60  Step 180/184  loss=0.4454  grad=0.021  ssim=0.202  freq=0.005
+Epoch 0044  avg_loss=0.5187  time=112.8s  lr=1.74e-05
+  Epoch 45/60  Step 20/184  loss=0.5094  grad=0.023  ssim=0.244  freq=0.006
+  Epoch 45/60  Step 40/184  loss=0.6362  grad=0.037  ssim=0.222  freq=0.008
+  Epoch 45/60  Step 60/184  loss=0.5485  grad=0.032  ssim=0.187  freq=0.007
+  Epoch 45/60  Step 80/184  loss=0.4108  grad=0.018  ssim=0.194  freq=0.005
+  Epoch 45/60  Step 100/184  loss=0.5966  grad=0.031  ssim=0.241  freq=0.007
+  Epoch 45/60  Step 120/184  loss=0.4329  grad=0.021  ssim=0.192  freq=0.005
+  Epoch 45/60  Step 140/184  loss=0.6036  grad=0.030  ssim=0.258  freq=0.007
+  Epoch 45/60  Step 160/184  loss=0.5283  grad=0.027  ssim=0.224  freq=0.006
+  Epoch 45/60  Step 180/184  loss=0.4460  grad=0.021  ssim=0.201  freq=0.005
+Epoch 0045  avg_loss=0.5074  time=112.8s  lr=1.55e-05
+  Epoch 46/60  Step 20/184  loss=0.5509  grad=0.025  ssim=0.257  freq=0.006
+  Epoch 46/60  Step 40/184  loss=0.5088  grad=0.025  ssim=0.224  freq=0.006
+  Epoch 46/60  Step 60/184  loss=0.7470  grad=0.042  ssim=0.271  freq=0.009
+  Epoch 46/60  Step 80/184  loss=0.4662  grad=0.023  ssim=0.200  freq=0.005
+  Epoch 46/60  Step 100/184  loss=0.4384  grad=0.021  ssim=0.189  freq=0.005
+  Epoch 46/60  Step 120/184  loss=0.4832  grad=0.020  ssim=0.246  freq=0.005
+  Epoch 46/60  Step 140/184  loss=0.5317  grad=0.025  ssim=0.237  freq=0.006
+  Epoch 46/60  Step 160/184  loss=0.4262  grad=0.019  ssim=0.199  freq=0.005
+  Epoch 46/60  Step 180/184  loss=0.4215  grad=0.021  ssim=0.186  freq=0.005
+Epoch 0046  avg_loss=0.5155  time=112.8s  lr=1.37e-05
+  Epoch 47/60  Step 20/184  loss=0.5549  grad=0.027  ssim=0.240  freq=0.007
+  Epoch 47/60  Step 40/184  loss=0.5199  grad=0.028  ssim=0.198  freq=0.007
+  Epoch 47/60  Step 60/184  loss=0.4911  grad=0.025  ssim=0.203  freq=0.007
+  Epoch 47/60  Step 80/184  loss=0.5542  grad=0.029  ssim=0.227  freq=0.007
+  Epoch 47/60  Step 100/184  loss=0.4911  grad=0.024  ssim=0.211  freq=0.006
+  Epoch 47/60  Step 120/184  loss=0.5049  grad=0.026  ssim=0.207  freq=0.006
+  Epoch 47/60  Step 140/184  loss=0.5539  grad=0.029  ssim=0.221  freq=0.007
+  Epoch 47/60  Step 160/184  loss=0.5353  grad=0.024  ssim=0.253  freq=0.006
+  Epoch 47/60  Step 180/184  loss=0.3677  grad=0.017  ssim=0.170  freq=0.004
+Epoch 0047  avg_loss=0.5105  time=112.8s  lr=1.20e-05
+  Epoch 48/60  Step 20/184  loss=0.4399  grad=0.020  ssim=0.206  freq=0.005
+  Epoch 48/60  Step 40/184  loss=0.4787  grad=0.021  ssim=0.232  freq=0.005
+  Epoch 48/60  Step 60/184  loss=0.5643  grad=0.030  ssim=0.224  freq=0.007
+  Epoch 48/60  Step 80/184  loss=0.5284  grad=0.024  ssim=0.241  freq=0.006
+  Epoch 48/60  Step 100/184  loss=0.5108  grad=0.021  ssim=0.255  freq=0.005
+  Epoch 48/60  Step 120/184  loss=0.5004  grad=0.024  ssim=0.216  freq=0.006
+  Epoch 48/60  Step 140/184  loss=0.6974  grad=0.039  ssim=0.262  freq=0.009
+  Epoch 48/60  Step 160/184  loss=0.5321  grad=0.027  ssim=0.221  freq=0.007
+  Epoch 48/60  Step 180/184  loss=0.4683  grad=0.022  ssim=0.211  freq=0.005
+Epoch 0048  avg_loss=0.5119  time=112.8s  lr=1.05e-05
+  Epoch 49/60  Step 20/184  loss=0.4614  grad=0.022  ssim=0.209  freq=0.006
+  Epoch 49/60  Step 40/184  loss=0.4843  grad=0.022  ssim=0.229  freq=0.005
+  Epoch 49/60  Step 60/184  loss=0.4512  grad=0.019  ssim=0.219  freq=0.005
+  Epoch 49/60  Step 80/184  loss=0.5113  grad=0.026  ssim=0.210  freq=0.007
+  Epoch 49/60  Step 100/184  loss=0.4312  grad=0.018  ssim=0.211  freq=0.005
+  Epoch 49/60  Step 120/184  loss=0.5559  grad=0.027  ssim=0.241  freq=0.006
+  Epoch 49/60  Step 140/184  loss=0.5152  grad=0.024  ssim=0.239  freq=0.006
+  Epoch 49/60  Step 160/184  loss=0.4364  grad=0.022  ssim=0.184  freq=0.005
+  Epoch 49/60  Step 180/184  loss=0.7057  grad=0.038  ssim=0.268  freq=0.008
+Epoch 0049  avg_loss=0.5136  time=112.8s  lr=8.99e-06
+  Epoch 50/60  Step 20/184  loss=0.5257  grad=0.026  ssim=0.229  freq=0.006
+  Epoch 50/60  Step 40/184  loss=0.6037  grad=0.031  ssim=0.247  freq=0.007
+  Epoch 50/60  Step 60/184  loss=0.5422  grad=0.028  ssim=0.217  freq=0.007
+  Epoch 50/60  Step 80/184  loss=0.5016  grad=0.025  ssim=0.211  freq=0.006
+  Epoch 50/60  Step 100/184  loss=0.5075  grad=0.022  ssim=0.243  freq=0.006
+  Epoch 50/60  Step 120/184  loss=0.3901  grad=0.017  ssim=0.190  freq=0.004
+  Epoch 50/60  Step 140/184  loss=0.5378  grad=0.025  ssim=0.247  freq=0.007
+  Epoch 50/60  Step 160/184  loss=0.4618  grad=0.022  ssim=0.206  freq=0.005
+  Epoch 50/60  Step 180/184  loss=0.5418  grad=0.024  ssim=0.253  freq=0.006
+Epoch 0050  avg_loss=0.5121  time=112.8s  lr=7.63e-06
+  Checkpoint saved → /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_ep0050.pth
+  Epoch 51/60  Step 20/184  loss=0.5036  grad=0.022  ssim=0.243  freq=0.005
+  Epoch 51/60  Step 40/184  loss=0.5732  grad=0.028  ssim=0.248  freq=0.007
+  Epoch 51/60  Step 60/184  loss=0.5572  grad=0.027  ssim=0.248  freq=0.007
+  Epoch 51/60  Step 80/184  loss=0.5793  grad=0.031  ssim=0.228  freq=0.007
+  Epoch 51/60  Step 100/184  loss=0.5010  grad=0.023  ssim=0.234  freq=0.006
+  Epoch 51/60  Step 120/184  loss=0.5029  grad=0.023  ssim=0.233  freq=0.006
+  Epoch 51/60  Step 140/184  loss=0.5153  grad=0.022  ssim=0.254  freq=0.006
+  Epoch 51/60  Step 160/184  loss=0.5426  grad=0.028  ssim=0.214  freq=0.007
+  Epoch 51/60  Step 180/184  loss=0.5922  grad=0.030  ssim=0.248  freq=0.007
+Epoch 0051  avg_loss=0.5128  time=112.8s  lr=6.40e-06
+  Epoch 52/60  Step 20/184  loss=0.4978  grad=0.025  ssim=0.214  freq=0.006
+  Epoch 52/60  Step 40/184  loss=0.5062  grad=0.023  ssim=0.235  freq=0.006
+  Epoch 52/60  Step 60/184  loss=0.5399  grad=0.028  ssim=0.220  freq=0.007
+  Epoch 52/60  Step 80/184  loss=0.5142  grad=0.023  ssim=0.248  freq=0.006
+  Epoch 52/60  Step 100/184  loss=0.4488  grad=0.022  ssim=0.197  freq=0.005
+  Epoch 52/60  Step 120/184  loss=0.5533  grad=0.027  ssim=0.240  freq=0.007
+  Epoch 52/60  Step 140/184  loss=0.5338  grad=0.024  ssim=0.252  freq=0.006
+  Epoch 52/60  Step 160/184  loss=0.5668  grad=0.031  ssim=0.218  freq=0.007
+  Epoch 52/60  Step 180/184  loss=0.5938  grad=0.029  ssim=0.258  freq=0.007
+Epoch 0052  avg_loss=0.5086  time=112.8s  lr=5.28e-06
+  Epoch 53/60  Step 20/184  loss=0.4847  grad=0.024  ssim=0.205  freq=0.006
+  Epoch 53/60  Step 40/184  loss=0.5401  grad=0.027  ssim=0.229  freq=0.007
+  Epoch 53/60  Step 60/184  loss=0.6083  grad=0.033  ssim=0.234  freq=0.008
+  Epoch 53/60  Step 80/184  loss=0.5238  grad=0.025  ssim=0.228  freq=0.006
+  Epoch 53/60  Step 100/184  loss=0.5640  grad=0.029  ssim=0.228  freq=0.007
+  Epoch 53/60  Step 120/184  loss=0.5927  grad=0.030  ssim=0.245  freq=0.007
+  Epoch 53/60  Step 140/184  loss=0.5467  grad=0.031  ssim=0.201  freq=0.007
+  Epoch 53/60  Step 160/184  loss=0.4518  grad=0.022  ssim=0.199  freq=0.006
+  Epoch 53/60  Step 180/184  loss=0.5289  grad=0.026  ssim=0.226  freq=0.006
+Epoch 0053  avg_loss=0.5143  time=112.8s  lr=4.29e-06
+  Epoch 54/60  Step 20/184  loss=0.5903  grad=0.032  ssim=0.224  freq=0.008
+  Epoch 54/60  Step 40/184  loss=0.4359  grad=0.019  ssim=0.211  freq=0.005
+  Epoch 54/60  Step 60/184  loss=0.4845  grad=0.023  ssim=0.214  freq=0.006
+  Epoch 54/60  Step 80/184  loss=0.5612  grad=0.027  ssim=0.250  freq=0.007
+  Epoch 54/60  Step 100/184  loss=0.5218  grad=0.025  ssim=0.224  freq=0.006
+  Epoch 54/60  Step 120/184  loss=0.5167  grad=0.026  ssim=0.219  freq=0.007
+  Epoch 54/60  Step 140/184  loss=0.6628  grad=0.038  ssim=0.240  freq=0.008
+  Epoch 54/60  Step 160/184  loss=0.4951  grad=0.020  ssim=0.251  freq=0.005
+  Epoch 54/60  Step 180/184  loss=0.5308  grad=0.027  ssim=0.221  freq=0.006
+Epoch 0054  avg_loss=0.5124  time=112.8s  lr=3.42e-06
+  Epoch 55/60  Step 20/184  loss=0.3898  grad=0.015  ssim=0.212  freq=0.004
+  Epoch 55/60  Step 40/184  loss=0.5734  grad=0.028  ssim=0.247  freq=0.007
+  Epoch 55/60  Step 60/184  loss=0.4968  grad=0.022  ssim=0.235  freq=0.005
+  Epoch 55/60  Step 80/184  loss=0.4994  grad=0.023  ssim=0.227  freq=0.005
+  Epoch 55/60  Step 100/184  loss=0.7321  grad=0.045  ssim=0.234  freq=0.010
+  Epoch 55/60  Step 120/184  loss=0.5391  grad=0.026  ssim=0.234  freq=0.006
+  Epoch 55/60  Step 140/184  loss=0.4672  grad=0.019  ssim=0.244  freq=0.005
+  Epoch 55/60  Step 160/184  loss=0.4139  grad=0.019  ssim=0.187  freq=0.005
+  Epoch 55/60  Step 180/184  loss=0.5144  grad=0.024  ssim=0.237  freq=0.006
+Epoch 0055  avg_loss=0.5134  time=112.8s  lr=2.69e-06
+  Epoch 56/60  Step 20/184  loss=0.5483  grad=0.029  ssim=0.216  freq=0.007
+  Epoch 56/60  Step 40/184  loss=0.4379  grad=0.021  ssim=0.191  freq=0.005
+  Epoch 56/60  Step 60/184  loss=0.5284  grad=0.025  ssim=0.231  freq=0.006
+  Epoch 56/60  Step 80/184  loss=0.5631  grad=0.031  ssim=0.210  freq=0.007
+  Epoch 56/60  Step 100/184  loss=0.5503  grad=0.030  ssim=0.206  freq=0.007
+  Epoch 56/60  Step 120/184  loss=0.4394  grad=0.020  ssim=0.205  freq=0.005
+  Epoch 56/60  Step 140/184  loss=0.4318  grad=0.017  ssim=0.227  freq=0.004
+  Epoch 56/60  Step 160/184  loss=0.4956  grad=0.022  ssim=0.231  freq=0.006
+  Epoch 56/60  Step 180/184  loss=0.4450  grad=0.022  ssim=0.197  freq=0.005
+Epoch 0056  avg_loss=0.5102  time=112.8s  lr=2.08e-06
+  Epoch 57/60  Step 20/184  loss=0.3941  grad=0.018  ssim=0.177  freq=0.004
+  Epoch 57/60  Step 40/184  loss=0.4573  grad=0.022  ssim=0.203  freq=0.006
+  Epoch 57/60  Step 60/184  loss=0.5479  grad=0.029  ssim=0.220  freq=0.006
+  Epoch 57/60  Step 80/184  loss=0.4706  grad=0.022  ssim=0.214  freq=0.005
+  Epoch 57/60  Step 100/184  loss=0.5782  grad=0.029  ssim=0.243  freq=0.007
+  Epoch 57/60  Step 120/184  loss=0.6005  grad=0.033  ssim=0.225  freq=0.008
+  Epoch 57/60  Step 140/184  loss=0.4063  grad=0.018  ssim=0.198  freq=0.004
+  Epoch 57/60  Step 160/184  loss=0.5702  grad=0.024  ssim=0.289  freq=0.006
+  Epoch 57/60  Step 180/184  loss=0.5370  grad=0.028  ssim=0.215  freq=0.006
+Epoch 0057  avg_loss=0.5162  time=112.8s  lr=1.61e-06
+  Epoch 58/60  Step 20/184  loss=0.5160  grad=0.024  ssim=0.230  freq=0.006
+  Epoch 58/60  Step 40/184  loss=0.5818  grad=0.029  ssim=0.241  freq=0.008
+  Epoch 58/60  Step 60/184  loss=0.6434  grad=0.036  ssim=0.233  freq=0.008
+  Epoch 58/60  Step 80/184  loss=0.5944  grad=0.032  ssim=0.232  freq=0.007
+  Epoch 58/60  Step 100/184  loss=0.5829  grad=0.031  ssim=0.233  freq=0.007
+  Epoch 58/60  Step 120/184  loss=0.4182  grad=0.019  ssim=0.200  freq=0.005
+  Epoch 58/60  Step 140/184  loss=0.4165  grad=0.016  ssim=0.219  freq=0.004
+  Epoch 58/60  Step 160/184  loss=0.4237  grad=0.020  ssim=0.193  freq=0.005
+  Epoch 58/60  Step 180/184  loss=0.4470  grad=0.022  ssim=0.192  freq=0.005
+Epoch 0058  avg_loss=0.5126  time=112.8s  lr=1.27e-06
+  Epoch 59/60  Step 20/184  loss=0.6929  grad=0.040  ssim=0.245  freq=0.009
+  Epoch 59/60  Step 40/184  loss=0.5508  grad=0.029  ssim=0.222  freq=0.006
+  Epoch 59/60  Step 60/184  loss=0.5509  grad=0.029  ssim=0.222  freq=0.006
+  Epoch 59/60  Step 80/184  loss=0.5753  grad=0.029  ssim=0.248  freq=0.007
+  Epoch 59/60  Step 100/184  loss=0.4782  grad=0.024  ssim=0.205  freq=0.006
+  Epoch 59/60  Step 120/184  loss=0.4423  grad=0.023  ssim=0.177  freq=0.005
+  Epoch 59/60  Step 140/184  loss=0.5766  grad=0.028  ssim=0.248  freq=0.006
+  Epoch 59/60  Step 160/184  loss=0.3301  grad=0.016  ssim=0.148  freq=0.004
+  Epoch 59/60  Step 180/184  loss=0.5211  grad=0.027  ssim=0.208  freq=0.007
+Epoch 0059  avg_loss=0.5145  time=112.8s  lr=1.07e-06
+  Epoch 60/60  Step 20/184  loss=0.3899  grad=0.019  ssim=0.170  freq=0.004
+  Epoch 60/60  Step 40/184  loss=0.5137  grad=0.024  ssim=0.229  freq=0.006
+  Epoch 60/60  Step 60/184  loss=0.5897  grad=0.032  ssim=0.227  freq=0.007
+  Epoch 60/60  Step 80/184  loss=0.6052  grad=0.032  ssim=0.243  freq=0.008
+  Epoch 60/60  Step 100/184  loss=0.4292  grad=0.016  ssim=0.236  freq=0.004
+  Epoch 60/60  Step 120/184  loss=0.5048  grad=0.024  ssim=0.228  freq=0.006
+  Epoch 60/60  Step 140/184  loss=0.6375  grad=0.035  ssim=0.238  freq=0.008
+  Epoch 60/60  Step 160/184  loss=0.5057  grad=0.025  ssim=0.211  freq=0.007
+  Epoch 60/60  Step 180/184  loss=0.5621  grad=0.027  ssim=0.242  freq=0.007
+Epoch 0060  avg_loss=0.5128  time=112.8s  lr=1.00e-06
+  Checkpoint saved → /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_ep0060.pth
+
+Training complete. Best loss: 0.5074
+Best checkpoint: /data/anhvv/ai_nlp_rs/experiment/checkpoints/detail_c3_best.pth
+GPU1_DONE

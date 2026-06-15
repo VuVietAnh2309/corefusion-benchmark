@@ -1,0 +1,57 @@
+[pipeline] Loaded checkpoint: experiment/checkpoints/detail_c2_best.pth
+
+Running ProposedFusion (RIME) on CT-MRI test set
+  A: /data/anhvv/ai_nlp_rs/datasets/anhvv/data_CT-MRI/test/CT
+  B: /data/anhvv/ai_nlp_rs/datasets/anhvv/data_CT-MRI/test/MRI
+  Out: /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel
+
+[pipeline] Fused in 19.29s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16009.png
+[pipeline] Fused in 19.03s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16010.png
+[pipeline] Fused in 18.96s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16011.png
+[pipeline] Fused in 18.93s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16012.png
+[pipeline] Fused in 19.03s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16013.png
+[pipeline] Fused in 18.98s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16014.png
+[pipeline] Fused in 18.52s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/16015.png
+[pipeline] Fused in 18.13s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/20013.png
+[pipeline] Fused in 18.50s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/2004.png
+[pipeline] Fused in 18.33s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/2010.png
+[pipeline] Fused in 18.33s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/2013.png
+[pipeline] Fused in 18.44s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/21014.png
+[pipeline] Fused in 18.32s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/28011.png
+[pipeline] Fused in 18.20s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/32011.png
+[pipeline] Fused in 18.12s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/33013.png
+[pipeline] Fused in 18.81s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/34008.png
+[pipeline] Fused in 18.27s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/34010.png
+[pipeline] Fused in 18.44s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/37011.png
+[pipeline] Fused in 18.16s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/41010.png
+[pipeline] Fused in 18.20s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/41011.png
+[pipeline] Fused in 18.23s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/41012.png
+[pipeline] Fused in 18.12s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/41013.png
+[pipeline] Fused in 18.19s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/41014.png
+[pipeline] Fused in 18.24s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel/41015.png
+
+Done. Results in /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_C2_sobel

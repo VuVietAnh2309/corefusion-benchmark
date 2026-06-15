@@ -1,0 +1,75 @@
+{
+  "best_metrics": [
+    "FMI",
+    "SSIM",
+    "CC",
+    "Qabf",
+    "SF",
+    "AG"
+  ],
+  "proposed_avgz": {
+    "FMI": 0.821,
+    "SSIM": 0.696,
+    "CC": 0.653,
+    "Qabf": 0.636,
+    "SF": 0.43,
+    "AG": 0.426
+  },
+  "CT-MRI": {
+    "proposed_rank": 4,
+    "n": 18,
+    "proposed_zbest": 0.739,
+    "top3": [
+      [
+        "CDDFuse",
+        0.911
+      ],
+      [
+        "Proposed-C",
+        0.841
+      ],
+      [
+        "MMIF-INet",
+        0.788
+      ]
+    ]
+  },
+  "PET-MRI": {
+    "proposed_rank": 5,
+    "n": 18,
+    "proposed_zbest": 0.499,
+    "top3": [
+      [
+        "Proposed-C",
+        0.871
+      ],
+      [
+        "MMIF-INet",
+        0.691
+      ],
+      [
+        "IFCNN",
+        0.662
+      ]
+    ]
+  },
+  "SPECT-MRI": {
+    "proposed_rank": 4,
+    "n": 17,
+    "proposed_zbest": 0.592,
+    "top3": [
+      [
+        "Proposed-C",
+        1.002
+      ],
+      [
+        "MMIF-INet",
+        0.936
+      ],
+      [
+        "IFCNN",
+        0.662
+      ]
+    ]
+  }
+}

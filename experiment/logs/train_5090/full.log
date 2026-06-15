@@ -1,0 +1,33 @@
+Training on 738 pairs | batch=4 | device=cuda
+Variant: full | modules: {'use_attn': True, 'use_mamba': True, 'use_feb': True}
+  Epoch 1/100  Step 20/184  loss=1.1746  grad=0.088  ssim=0.234  freq=0.015
+  Epoch 1/100  Step 40/184  loss=0.9749  grad=0.068  ssim=0.237  freq=0.013
+  Epoch 1/100  Step 60/184  loss=0.5782  grad=0.038  ssim=0.168  freq=0.007
+  Epoch 1/100  Step 80/184  loss=0.6288  grad=0.041  ssim=0.182  freq=0.008
+  Epoch 1/100  Step 100/184  loss=0.6903  grad=0.043  ssim=0.216  freq=0.009
+  Epoch 1/100  Step 120/184  loss=0.6072  grad=0.036  ssim=0.210  freq=0.007
+  Epoch 1/100  Step 140/184  loss=0.8996  grad=0.060  ssim=0.246  freq=0.011
+  Epoch 1/100  Step 160/184  loss=0.6691  grad=0.043  ssim=0.195  freq=0.008
+  Epoch 1/100  Step 180/184  loss=0.6160  grad=0.036  ssim=0.210  freq=0.007
+Epoch 0001  avg_loss=0.8067  time=113.3s  lr=1.00e-04
+  Epoch 2/100  Step 20/184  loss=0.6253  grad=0.037  ssim=0.215  freq=0.007
+  Epoch 2/100  Step 40/184  loss=0.6905  grad=0.041  ssim=0.234  freq=0.008
+  Epoch 2/100  Step 60/184  loss=0.6982  grad=0.045  ssim=0.206  freq=0.009
+  Epoch 2/100  Step 80/184  loss=0.7134  grad=0.044  ssim=0.225  freq=0.008
+  Epoch 2/100  Step 100/184  loss=0.8430  grad=0.056  ssim=0.235  freq=0.011
+  Epoch 2/100  Step 120/184  loss=0.5281  grad=0.029  ssim=0.206  freq=0.006
+  Epoch 2/100  Step 140/184  loss=0.5552  grad=0.029  ssim=0.228  freq=0.006
+  Epoch 2/100  Step 160/184  loss=0.5488  grad=0.030  ssim=0.214  freq=0.006
+  Epoch 2/100  Step 180/184  loss=0.5443  grad=0.028  ssim=0.227  freq=0.006
+Epoch 0002  avg_loss=0.6506  time=113.0s  lr=9.99e-05
+  Epoch 3/100  Step 20/184  loss=0.7124  grad=0.044  ssim=0.225  freq=0.009
+  Epoch 3/100  Step 40/184  loss=0.5231  grad=0.028  ssim=0.204  freq=0.006
+  Epoch 3/100  Step 60/184  loss=0.6064  grad=0.035  ssim=0.220  freq=0.007
+  Epoch 3/100  Step 80/184  loss=0.6368  grad=0.036  ssim=0.232  freq=0.008
+  Epoch 3/100  Step 100/184  loss=0.5923  grad=0.034  ssim=0.211  freq=0.007
+  Epoch 3/100  Step 120/184  loss=0.6595  grad=0.039  ssim=0.222  freq=0.008
+  Epoch 3/100  Step 140/184  loss=0.6481  grad=0.037  ssim=0.236  freq=0.007
+  Epoch 3/100  Step 160/184  loss=0.6578  grad=0.039  ssim=0.227  freq=0.007
+  Epoch 3/100  Step 180/184  loss=0.4870  grad=0.027  ssim=0.181  freq=0.005
+Epoch 0003  avg_loss=0.6215  time=112.9s  lr=9.98e-05
+  Epoch 4/100  Step 20/184  loss=0.5847  grad=0.031  ssim=0.234  freq=0.006

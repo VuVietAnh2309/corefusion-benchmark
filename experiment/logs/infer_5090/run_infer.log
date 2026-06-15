@@ -1,0 +1,12 @@
+===== full-model jobs (RIME x3 + COA), concurrent =====
+[start] rime_ct
+[start] rime_pet
+[start] rime_spect
+[start] coa_ct
+[FAIL]  coa_ct — see experiment/logs/infer_5090/coa_ct.log
+Terminated
+[FAIL]  rime_spect — see experiment/logs/infer_5090/rime_spect.log
+Terminated
+[FAIL]  rime_pet — see experiment/logs/infer_5090/rime_pet.log
+Terminated
+[FAIL]  rime_ct — see experiment/logs/infer_5090/rime_ct.log

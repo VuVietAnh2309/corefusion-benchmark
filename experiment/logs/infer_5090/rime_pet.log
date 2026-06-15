@@ -1,0 +1,57 @@
+[pipeline] Loaded checkpoint: experiment/checkpoints/detail_full_best.pth
+
+Running ProposedFusion (RIME) on PET-MRI test set
+  A: /data/anhvv/ai_nlp_rs/datasets/anhvv/data_PET-MRI/test/PET
+  B: /data/anhvv/ai_nlp_rs/datasets/anhvv/data_PET-MRI/test/MRI
+  Out: /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME
+
+[pipeline] Fused in 19.25s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25015.png
+[pipeline] Fused in 19.10s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25022.png
+[pipeline] Fused in 19.14s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25027.png
+[pipeline] Fused in 18.83s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25038.png
+[pipeline] Fused in 18.77s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25046.png
+[pipeline] Fused in 18.80s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25055.png
+[pipeline] Fused in 18.75s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25063.png
+[pipeline] Fused in 18.84s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/25073.png
+[pipeline] Fused in 18.99s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30034.png
+[pipeline] Fused in 18.78s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30043.png
+[pipeline] Fused in 19.00s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30057.png
+[pipeline] Fused in 18.80s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30062.png
+[pipeline] Fused in 18.90s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30066.png
+[pipeline] Fused in 18.67s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30071.png
+[pipeline] Fused in 18.77s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30084.png
+[pipeline] Fused in 18.72s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30092.png
+[pipeline] Fused in 18.84s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/30100.png
+[pipeline] Fused in 18.86s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41041.png
+[pipeline] Fused in 18.89s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41054.png
+[pipeline] Fused in 19.00s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41066.png
+[pipeline] Fused in 18.75s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41071.png
+[pipeline] Fused in 18.88s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41083.png
+[pipeline] Fused in 18.89s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41094.png
+[pipeline] Fused in 18.59s  (RIME base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME/41101.png
+
+Done. Results in /data/anhvv/ai_nlp_rs/experiment/results/PET-MRI/Proposed_RIME

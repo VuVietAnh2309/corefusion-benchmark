@@ -1,0 +1,57 @@
+[pipeline] Loaded checkpoint: experiment/checkpoints/detail_full_best.pth
+
+Running ProposedFusion (COA) on CT-MRI test set
+  A: /data/anhvv/ai_nlp_rs/datasets/anhvv/data_CT-MRI/test/CT
+  B: /data/anhvv/ai_nlp_rs/datasets/anhvv/data_CT-MRI/test/MRI
+  Out: /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA
+
+[pipeline] Fused in 38.22s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16009.png
+[pipeline] Fused in 37.94s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16010.png
+[pipeline] Fused in 37.84s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16011.png
+[pipeline] Fused in 37.67s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16012.png
+[pipeline] Fused in 39.49s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16013.png
+[pipeline] Fused in 38.25s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16014.png
+[pipeline] Fused in 38.05s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/16015.png
+[pipeline] Fused in 37.25s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/20013.png
+[pipeline] Fused in 38.07s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/2004.png
+[pipeline] Fused in 37.64s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/2010.png
+[pipeline] Fused in 37.70s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/2013.png
+[pipeline] Fused in 36.88s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/21014.png
+[pipeline] Fused in 36.40s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/28011.png
+[pipeline] Fused in 36.00s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/32011.png
+[pipeline] Fused in 37.58s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/33013.png
+[pipeline] Fused in 38.28s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/34008.png
+[pipeline] Fused in 38.16s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/34010.png
+[pipeline] Fused in 38.07s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/37011.png
+[pipeline] Fused in 38.00s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/41010.png
+[pipeline] Fused in 37.62s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/41011.png
+[pipeline] Fused in 37.75s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/41012.png
+[pipeline] Fused in 37.58s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/41013.png
+[pipeline] Fused in 37.67s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/41014.png
+[pipeline] Fused in 37.74s  (COA base + Mamba detail)
+  Saved → /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA/41015.png
+
+Done. Results in /data/anhvv/ai_nlp_rs/experiment/results/CT-MRI/Proposed_COA

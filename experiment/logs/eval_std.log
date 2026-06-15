@@ -1,0 +1,68 @@
+[CT-MRI] OK Proposed
+[CT-MRI] SKIP FusionMamba (0 imgs)
+[CT-MRI] OK MambaDFuse
+[CT-MRI] OK CDDFuse_IVF
+[CT-MRI] OK CDDFuse_MIF
+[CT-MRI] OK SwinFusion
+[CT-MRI] OK IFCNN
+[CT-MRI] OK NestFuse
+[CT-MRI] OK MUFusion
+[CT-MRI] OK LRFNet
+[CT-MRI] OK EMMA
+[CT-MRI] OK DDFM
+[CT-MRI] OK DIDFuse
+[CT-MRI] OK EFCNet
+[CT-MRI] OK LWNet
+[CT-MRI] OK MLFuse
+[CT-MRI] OK MMIF-INet
+[CT-MRI] OK ReCoNet
+[CT-MRI] OK IF-FILM
+[PET-MRI] OK Proposed
+[PET-MRI] SKIP FusionMamba (0 imgs)
+[ WARN:0@158.122] global loadsave.cpp:278 findDecoder imread_('/data/anhvv/ai_nlp_rs/datasets/anhvv/data_PET-MRI/test/PET/179.png'): can't open/read file: check file path/integrity
+[ WARN:0@158.122] global loadsave.cpp:278 findDecoder imread_('/data/anhvv/ai_nlp_rs/datasets/anhvv/data_PET-MRI/test/MRI/179.png'): can't open/read file: check file path/integrity
+[PET-MRI] OK MambaDFuse
+[PET-MRI] OK CDDFuse_IVF
+[PET-MRI] OK CDDFuse_MIF
+[PET-MRI] OK SwinFusion
+[PET-MRI] OK IFCNN
+[PET-MRI] OK NestFuse
+[PET-MRI] OK MUFusion
+[PET-MRI] OK LRFNet
+[PET-MRI] OK EMMA
+[PET-MRI] OK DDFM
+[PET-MRI] OK DIDFuse
+[PET-MRI] OK EFCNet
+[PET-MRI] OK LWNet
+[PET-MRI] OK MLFuse
+[PET-MRI] OK MMIF-INet
+[PET-MRI] OK ReCoNet
+[PET-MRI] OK IF-FILM
+[SPECT-MRI] OK Proposed
+[SPECT-MRI] SKIP FusionMamba (0 imgs)
+[SPECT-MRI] OK MambaDFuse
+[SPECT-MRI] OK CDDFuse_IVF
+[SPECT-MRI] OK CDDFuse_MIF
+[SPECT-MRI] OK SwinFusion
+[SPECT-MRI] OK IFCNN
+[SPECT-MRI] OK NestFuse
+[SPECT-MRI] OK MUFusion
+[SPECT-MRI] OK LRFNet
+[SPECT-MRI] OK EMMA
+[SPECT-MRI] SKIP DDFM (5 imgs)
+[SPECT-MRI] OK DIDFuse
+[SPECT-MRI] OK EFCNet
+[SPECT-MRI] OK LWNet
+[SPECT-MRI] OK MLFuse
+[SPECT-MRI] OK MMIF-INet
+[SPECT-MRI] OK ReCoNet
+[SPECT-MRI] OK IF-FILM
+Saved rq4_metrics.json
+[RQ3] OK C1 no-DL (max-abs)
+[RQ3] OK C2 SobelCNN
+[RQ3] OK C3 +BiMamba
+[RQ3] OK C4 full
+[RQ2] OK RIME (proposed)
+[RQ2] OK COA
+Saved ablation_metrics.json
+EVAL_STD_DONE

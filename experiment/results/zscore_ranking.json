@@ -1,0 +1,137 @@
+{
+  "CT-MRI": {
+    "proposed_rank": 11,
+    "n": 18,
+    "proposed_meanZ": 0.11889827876052844,
+    "proposedC_rank": 4,
+    "proposedC_meanZ": 0.5076953156468046,
+    "top5": [
+      [
+        "CDDFuse",
+        0.817
+      ],
+      [
+        "EFCNet",
+        0.734
+      ],
+      [
+        "MambaDFuse",
+        0.628
+      ],
+      [
+        "Proposed-C",
+        0.508
+      ],
+      [
+        "IF-FILM",
+        0.477
+      ]
+    ],
+    "proposed_group_z": {
+      "Thông tin (EN,MI,FMI)": -0.303,
+      "Trung thực (CC,SCD,VIF)": 0.242,
+      "Cạnh/Tần số (Qabf,SF,AG)": 0.825,
+      "Cấu trúc (SSIM)": 0.544,
+      "Thống kê (SD)": -0.159,
+      "Tham chiếu (PSNR)": 0.097
+    },
+    "proposedC_group_z": {
+      "Thông tin (EN,MI,FMI)": -0.196,
+      "Trung thực (CC,SCD,VIF)": 0.452,
+      "Cạnh/Tần số (Qabf,SF,AG)": 1.215,
+      "Cấu trúc (SSIM)": 0.474,
+      "Thống kê (SD)": 1.263,
+      "Tham chiếu (PSNR)": -0.737
+    }
+  },
+  "PET-MRI": {
+    "proposed_rank": 12,
+    "n": 18,
+    "proposed_meanZ": -0.30016241917576747,
+    "proposedC_rank": 6,
+    "proposedC_meanZ": 0.5160714074367456,
+    "top5": [
+      [
+        "CDDFuse",
+        0.963
+      ],
+      [
+        "IF-FILM",
+        0.74
+      ],
+      [
+        "MMIF-INet",
+        0.724
+      ],
+      [
+        "MambaDFuse",
+        0.663
+      ],
+      [
+        "EFCNet",
+        0.651
+      ]
+    ],
+    "proposed_group_z": {
+      "Thông tin (EN,MI,FMI)": -0.444,
+      "Trung thực (CC,SCD,VIF)": -0.019,
+      "Cạnh/Tần số (Qabf,SF,AG)": 0.189,
+      "Cấu trúc (SSIM)": 0.698,
+      "Thống kê (SD)": -0.815,
+      "Tham chiếu (PSNR)": -0.145
+    },
+    "proposedC_group_z": {
+      "Thông tin (EN,MI,FMI)": -0.283,
+      "Trung thực (CC,SCD,VIF)": 0.29,
+      "Cạnh/Tần số (Qabf,SF,AG)": 1.217,
+      "Cấu trúc (SSIM)": 0.79,
+      "Thống kê (SD)": 1.646,
+      "Tham chiếu (PSNR)": -0.342
+    }
+  },
+  "SPECT-MRI": {
+    "proposed_rank": 9,
+    "n": 17,
+    "proposed_meanZ": 0.0912157268962858,
+    "proposedC_rank": 4,
+    "proposedC_meanZ": 0.7331136109258947,
+    "top5": [
+      [
+        "CDDFuse",
+        1.053
+      ],
+      [
+        "EFCNet",
+        0.95
+      ],
+      [
+        "MMIF-INet",
+        0.747
+      ],
+      [
+        "Proposed-C",
+        0.733
+      ],
+      [
+        "IF-FILM",
+        0.705
+      ]
+    ],
+    "proposed_group_z": {
+      "Thông tin (EN,MI,FMI)": -0.09,
+      "Trung thực (CC,SCD,VIF)": 0.062,
+      "Cạnh/Tần số (Qabf,SF,AG)": 0.477,
+      "Cấu trúc (SSIM)": 0.846,
+      "Thống kê (SD)": -0.472,
+      "Tham chiếu (PSNR)": 0.411
+    },
+    "proposedC_group_z": {
+      "Thông tin (EN,MI,FMI)": 0.038,
+      "Trung thực (CC,SCD,VIF)": 0.429,
+      "Cạnh/Tần số (Qabf,SF,AG)": 1.457,
+      "Cấu trúc (SSIM)": 0.781,
+      "Thống kê (SD)": 1.182,
+      "Tham chiếu (PSNR)": -0.144
+    }
+  }
+}
