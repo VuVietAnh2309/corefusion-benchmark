@@ -2,3 +2,23 @@ models
 .agent-skills
 research/docs
 fusion_images/
+fusion_images/DDFM
+research/latex
+tools/PlotNeuralNet
+
+# Model checkpoints & weights
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+experiment/checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private
+.claude/
+memory/

@@ -1,7 +1,7 @@
 """
 Central Evaluation Script — Image Fusion Benchmark
 ====================================================
-Chạy từ root: /data2/anhvv/ai_nlp_rs/
+Chạy từ root: /data/anhvv/ai_nlp_rs/
 
 Usage:
     python eval.py --model MambaDFuse --dataset CT-MRI
@@ -30,7 +30,7 @@ sys.path.insert(0, ROOT)
 
 from utils.metrics import (
     evaluate_all,
-    BENCHMARK_METRICS, FUSIONMAMBA_METRICS, LIU2012_METRICS, BASIC_METRICS, ALL_METRICS
+    OFFICIAL_METRICS, BENCHMARK_METRICS, FUSIONMAMBA_METRICS, LIU2012_METRICS, BASIC_METRICS, ALL_METRICS
 )
 
 # ──────────────────────────────────────────────────────────────
@@ -100,34 +100,78 @@ MODELS = {
 }
 
 # ──────────────────────────────────────────────────────────────
-# Source dirs riêng cho từng model (override DATASETS nếu có)
-# CDDFuse dùng test_img nội bộ nên source phải khớp với đó
+# New models with results from inference runs
 # ──────────────────────────────────────────────────────────────
-_cddfuse_sources = {
-    'CT-MRI':    ('models/CDDFuse/test_img/MRI_CT/CT',      'models/CDDFuse/test_img/MRI_CT/MRI'),
-    'PET-MRI':   ('models/CDDFuse/test_img/MRI_PET/PET',    'models/CDDFuse/test_img/MRI_PET/MRI'),
-    'SPECT-MRI': ('models/CDDFuse/test_img/MRI_SPECT/SPECT','models/CDDFuse/test_img/MRI_SPECT/MRI'),
+_new_models = {
+    'EFCNet': {
+        'CT-MRI':    'models/EFCNet/results/CT-MRI',
+        'PET-MRI':   'models/EFCNet/results/PET-MRI',
+        'SPECT-MRI': 'models/EFCNet/results/SPECT-MRI',
+    },
+    'LWNet': {
+        'CT-MRI':    'models/LWNet/results/CT-MRI',
+        'PET-MRI':   'models/LWNet/results/PET-MRI',
+        'SPECT-MRI': 'models/LWNet/results/SPECT-MRI',
+    },
+    'MLFuse': {
+        'CT-MRI':    'models/MLFuse/results/CT-MRI',
+        'PET-MRI':   'models/MLFuse/results/PET-MRI',
+        'SPECT-MRI': 'models/MLFuse/results/SPECT-MRI',
+    },
+    'MMIF-INet': {
+        'CT-MRI':    'models/MMIF-INet/results/CT-MRI',
+        'PET-MRI':   'models/MMIF-INet/results/PET-MRI',
+        'SPECT-MRI': 'models/MMIF-INet/results/SPECT-MRI',
+    },
+    'ReCoNet': {
+        'CT-MRI':    'models/ReCoNet/results/CT-MRI',
+        'PET-MRI':   'models/ReCoNet/results/PET-MRI',
+        'SPECT-MRI': 'models/ReCoNet/results/SPECT-MRI',
+    },
+    'IF-FILM': {
+        'CT-MRI':    'models/IF-FILM/results/CT-MRI',
+        'PET-MRI':   'models/IF-FILM/results/PET-MRI',
+        'SPECT-MRI': 'models/IF-FILM/results/SPECT-MRI',
+    },
 }
-MODEL_SOURCES = {
-    'CDDFuse_IVF': _cddfuse_sources,
-    'CDDFuse_MIF': _cddfuse_sources,
-}
+MODELS.update(_new_models)
+
+# ──────────────────────────────────────────────────────────────
+# Pairs_Evaluate models (results in datasets/Pairs_Evaluate/results/<Model>/)
+# ──────────────────────────────────────────────────────────────
+_PE = 'Pairs_Evaluate'
+_pe_results = lambda m: {_PE: f'datasets/Pairs_Evaluate/results/{m}'}
+for _m in ['NestFuse', 'IFCNN', 'EMMA', 'LRFNet', 'DIDFuse', 'MUFusion',
+           'CDDFuse', 'SwinFusion', 'MambaDFuse', 'EFCNet', 'DDFM',
+           'MLFuse', 'MMIF-INet', 'ReCoNet', 'LWNet']:
+    MODELS.setdefault(_m, {})
+    MODELS[_m][_PE] = f'datasets/Pairs_Evaluate/results/{_m}'
+
+# ──────────────────────────────────────────────────────────────
+# Source dirs riêng cho từng model (override DATASETS nếu có)
+# Tất cả models dùng chung datasets/anhvv
+# ──────────────────────────────────────────────────────────────
+MODEL_SOURCES = {}
 
 # ──────────────────────────────────────────────────────────────
 # Source dirs theo dataset
 # ──────────────────────────────────────────────────────────────
 DATASETS = {
     'CT-MRI': {
-        'source1': 'datasets/data_CT-MRI/test/CT',
-        'source2': 'datasets/data_CT-MRI/test/MRI',
+        'source1': 'datasets/anhvv/data_CT-MRI/test/CT',
+        'source2': 'datasets/anhvv/data_CT-MRI/test/MRI',
     },
     'PET-MRI': {
-        'source1': 'datasets/data_PET-MRI/test/PET',
-        'source2': 'datasets/data_PET-MRI/test/MRI',
+        'source1': 'datasets/anhvv/data_PET-MRI/test/PET',
+        'source2': 'datasets/anhvv/data_PET-MRI/test/MRI',
     },
     'SPECT-MRI': {
-        'source1': 'datasets/data_SPECT-MRI/test/SPECT',
-        'source2': 'datasets/data_SPECT-MRI/test/MRI',
+        'source1': 'datasets/anhvv/data_SPECT-MRI/test/SPECT',
+        'source2': 'datasets/anhvv/data_SPECT-MRI/test/MRI',
+    },
+    'Pairs_Evaluate': {
+        'source1': 'datasets/Pairs_Evaluate/MRI',
+        'source2': 'datasets/Pairs_Evaluate/Y',
     },
 }
 
@@ -170,14 +214,14 @@ def main():
     parser.add_argument('--model',   type=str, choices=list(MODELS.keys()),
                         help='Tên model cần eval')
     parser.add_argument('--dataset', type=str, choices=list(DATASETS.keys()), required=True,
-                        help='Dataset: CT-MRI | PET-MRI | SPECT-MRI')
+                        help='Dataset: CT-MRI | PET-MRI | SPECT-MRI | Pairs_Evaluate')
     parser.add_argument('--fused_dir', type=str, default=None,
                         help='Override thư mục fused output (không cần --model)')
     parser.add_argument('--all',    action='store_true',
                         help='Chạy tất cả models trên dataset chỉ định')
-    parser.add_argument('--group',  type=str, default='benchmark',
-                        choices=['benchmark', 'fusionmamba', 'liu2012', 'basic', 'all'],
-                        help='benchmark=16 (mặc định) | fusionmamba=4 | liu2012=12 | all=22')
+    parser.add_argument('--group',  type=str, default='official',
+                        choices=['official', 'benchmark', 'fusionmamba', 'liu2012', 'basic', 'all'],
+                        help='official=15 chính thức (mặc định) | benchmark=15 | fusionmamba=4 | liu2012=12 | all=15')
     parser.add_argument('--color',  type=str, default='gray',
                         choices=['gray', 'ycbcr'],
                         help='gray (mặc định cho medical) | ycbcr')
@@ -185,6 +229,7 @@ def main():
 
     # Chọn metric group
     group_map = {
+        'official':    OFFICIAL_METRICS,
         'benchmark':   BENCHMARK_METRICS,
         'fusionmamba': FUSIONMAMBA_METRICS,
         'liu2012':     LIU2012_METRICS,
