@@ -2,3 +2,6 @@ models
 .agent-skills
 research/docs
 fusion_images/
+
+__pycache__/
+*.pyc
