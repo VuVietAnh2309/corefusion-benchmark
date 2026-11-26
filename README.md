@@ -13,6 +13,12 @@ This repository holds the benchmarking side of the **CoRe-Fusion** project (trai
 
 The CoRe-Fusion fusion pipeline itself is **not** in this repository.
 
+> [!TIP]
+> **Looking for the metrics only?** The MATLAB-verified metric implementations have been extracted into a standalone,
+> installable library: [**fusion-metrics**](https://github.com/VuVietAnh2309/fusion-metrics)
+> (`pip install fusion-metrics`, values checked against the original `.m` files to ≤1e-12).
+> New projects should use it. This repository keeps `utils/metrics.py` to reproduce the original benchmark runs.
+
 ## Key features
 
 - **Metrics** (`utils/metrics.py`, NumPy/OpenCV/SciPy), grouped as follows:
@@ -29,7 +35,7 @@ The CoRe-Fusion fusion pipeline itself is **not** in this repository.
 ## Repository structure
 
 ```
-medical_fusion_image/
+corefusion-benchmark/
 ├── eval.py                  # Central evaluation CLI (model × dataset → metric table)
 ├── run_benchmark.sh         # Inference + evaluation driver for CDDFuse / MambaDFuse / SwinFusion / IFCNN
 ├── utils/
@@ -94,8 +100,9 @@ This repository contains no stored metric tables. Run `eval.py` on `fusion_image
 
 ## Related repositories
 
-- [Image_fusion_datasets](https://github.com/VuVietAnh2309/Image_fusion_datasets): the curated CoRe-Fusion datasets (PET–MRI, SPECT–MRI with train/val/test splits, the external PET–CT cohort, and CT–MRI), with source citations (Harvard Whole Brain Atlas, TCIA STS).
-- [medical_fusion_topic_research](https://github.com/VuVietAnh2309/medical_fusion_topic_research): literature notes, reading path, and a metrics guide for this research direction.
+- [fusion-metrics](https://github.com/VuVietAnh2309/fusion-metrics): standalone, MATLAB-verified Python library of the fusion-quality metrics (`pip install fusion-metrics`).
+- [corefusion-datasets](https://github.com/VuVietAnh2309/corefusion-datasets): the curated CoRe-Fusion datasets (PET–MRI, SPECT–MRI with train/val/test splits, the external PET–CT cohort, and CT–MRI), with source citations (Harvard Whole Brain Atlas, TCIA STS).
+- [medical-image-fusion-notes](https://github.com/VuVietAnh2309/medical-image-fusion-notes): literature notes, reading path, and a metrics guide for this research direction.
 
 ## Acknowledgements
 
