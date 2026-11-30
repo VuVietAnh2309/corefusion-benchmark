@@ -2,6 +2,9 @@
 
 Evaluation toolkit and baseline fused outputs for multimodal medical image fusion (CT–MRI, PET–MRI, SPECT–MRI).
 
+> **🏆 [Leaderboard](LEADERBOARD.md):** 9 published fusion methods scored on the same test pairs with 35 MATLAB-verified
+> metrics — copy the numbers into your comparison table instead of re-running every baseline.
+
 ## Overview
 
 This repository holds the benchmarking side of the **CoRe-Fusion** project (training-free multimodal medical image fusion). It provides:
@@ -96,7 +99,11 @@ python utils/metrics.py --fused_dir <fused> --source1_dir <modality_A> --source2
 
 ## Results
 
-This repository contains no stored metric tables. Run `eval.py` on `fusion_images_color/` to regenerate them.
+**[🏆 LEADERBOARD.md](LEADERBOARD.md)** — 9 published methods × CT–MRI / PET–MRI / SPECT–MRI, all 35 metrics of
+[fusion-metrics](https://github.com/VuVietAnh2309/fusion-metrics) (mean ± std, best / second best marked, average
+rank), with per-image CSVs in [`leaderboard/results/`](leaderboard/results). Regenerate with
+`python leaderboard/compute.py --jobs 4 && python leaderboard/make_table.py`. `eval.py` still reproduces the original
+benchmark runs with `utils/metrics.py`.
 
 ## Related repositories
 
